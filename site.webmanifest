@@ -1,0 +1,11 @@
+{
+  "name": "Mentorai Windows",
+  "short_name": "MentoraiWind",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a",
+  "lang": "es",
+  "icons": []
+}
