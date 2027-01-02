@@ -69,9 +69,7 @@ class MentorAIApp:
             response.get("original_query", ""), body, response.get("topic", "General")
         )
         if response.get("matched_term"):
-            completed = (
-                input("\n¿Marcar este tema como entendido? (s/N): ").strip().casefold()
-            )
+            completed = input("\n¿Marcar este tema como entendido? (s/N): ").strip().casefold()
             if completed == "s":
                 self.store.complete_topic(str(response["matched_term"]))
         input("\nPulsa Enter para continuar…")
@@ -115,7 +113,9 @@ class MentorAIApp:
             self.clear_screen()
             self.print_header()
             print("RUTAS DE APRENDIZAJE GUIADAS")
-            print("Todo ocurre en local: no se ejecutan comandos ni se piden datos personales.\n")
+            print(
+                "Todo ocurre en local: no se ejecutan comandos ni se piden datos personales.\n"
+            )
             print("1. Diagnóstico y ruta recomendada")
             print("2. Ver rutas y progreso")
             print("3. Continuar siguiente lección pendiente")
@@ -252,8 +252,7 @@ class MentorAIApp:
             if not path_id:
                 return
         include_history = (
-            input("¿Incluir consultas locales redactadas? (s/N): ").strip().casefold()
-            == "s"
+            input("¿Incluir consultas locales redactadas? (s/N): ").strip().casefold() == "s"
         )
         filename = input("Archivo de destino [apuntes_mentorai.md]: ").strip()
         destination = Path(filename or "apuntes_mentorai.md")
@@ -303,9 +302,7 @@ class MentorAIApp:
             self.store.set_language(language)
 
     def clear_local_data(self) -> None:
-        confirmation = input(
-            "Escribe BORRAR para eliminar historial, progreso y clave: "
-        )
+        confirmation = input("Escribe BORRAR para eliminar historial, progreso y clave: ")
         if confirmation == "BORRAR":
             self.store.delete_all()
             self.store.reset_profile()
