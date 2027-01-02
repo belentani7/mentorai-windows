@@ -69,7 +69,8 @@ class MentorAIApp:
             response.get("original_query", ""), body, response.get("topic", "General")
         )
         if response.get("matched_term"):
-            completed = input("\n¿Marcar este tema como entendido? (s/N): ").strip().casefold()
+            prompt = "\n¿Marcar este tema como entendido? (s/N): "
+            completed = input(prompt).strip().casefold()
             if completed == "s":
                 self.store.complete_topic(str(response["matched_term"]))
         input("\nPulsa Enter para continuar…")
@@ -113,9 +114,11 @@ class MentorAIApp:
             self.clear_screen()
             self.print_header()
             print("RUTAS DE APRENDIZAJE GUIADAS")
-            print(
-                "Todo ocurre en local: no se ejecutan comandos ni se piden datos personales.\n"
+            message = (
+                "Todo ocurre en local: no se ejecutan comandos "
+                "ni se piden datos personales.\n"
             )
+            print(message)
             print("1. Diagnóstico y ruta recomendada")
             print("2. Ver rutas y progreso")
             print("3. Continuar siguiente lección pendiente")
@@ -161,7 +164,8 @@ class MentorAIApp:
         result = self.flow.diagnose(answers)
         print(f"\nRUTA RECOMENDADA: {result.title}")
         print(result.explanation)
-        start = input("\n¿Abrir la primera lección pendiente? (s/N): ").strip().casefold()
+        prompt = "\n¿Abrir la primera lección pendiente? (s/N): "
+        start = input(prompt).strip().casefold()
         if start == "s":
             index = self.flow.next_lesson(result.path_id)
             self.run_lesson(result.path_id, 0 if index is None else index)
@@ -219,7 +223,8 @@ class MentorAIApp:
             print(lesson["exercise"]["prompt"])
             for number, option in enumerate(lesson["exercise"]["options"], 1):
                 print(f"  {number}. {option}")
-            value = input("\nTu respuesta (número o texto, 'salir' para volver): ").strip()
+            prompt = "\nTu respuesta (número o texto, 'salir' para volver): "
+            value = input(prompt).strip()
             if value.casefold() in ("salir", "volver", ""):
                 return
             result = self.flow.check_exercise(path_id, current, value)
@@ -239,7 +244,8 @@ class MentorAIApp:
                 print("\nHas completado todas las lecciones de esta ruta.")
                 input("\nPulsa Enter para continuar…")
                 return
-            more = input("\n¿Continuar con la siguiente lección? (s/N): ").strip().casefold()
+            prompt = "\n¿Continuar con la siguiente lección? (s/N): "
+            more = input(prompt).strip().casefold()
             if more != "s":
                 return
             current = following
@@ -251,9 +257,8 @@ class MentorAIApp:
             path_id = self._select_path(self.flow)
             if not path_id:
                 return
-        include_history = (
-            input("¿Incluir consultas locales redactadas? (s/N): ").strip().casefold() == "s"
-        )
+        prompt = "¿Incluir consultas locales redactadas? (s/N): "
+        include_history = input(prompt).strip().casefold() == "s"
         filename = input("Archivo de destino [apuntes_mentorai.md]: ").strip()
         destination = Path(filename or "apuntes_mentorai.md")
         try:
@@ -302,7 +307,8 @@ class MentorAIApp:
             self.store.set_language(language)
 
     def clear_local_data(self) -> None:
-        confirmation = input("Escribe BORRAR para eliminar historial, progreso y clave: ")
+        prompt = "Escribe BORRAR para eliminar historial, progreso y clave: "
+        confirmation = input(prompt)
         if confirmation == "BORRAR":
             self.store.delete_all()
             self.store.reset_profile()
