@@ -79,7 +79,7 @@ color:var(--accent2);padding:4px 10px;border-radius:999px;margin:10px 0}
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="format-detection" content="telephone=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="manifest" href="manifest.webmanifest">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"mentorai-windows","url":"https://github.com/belentani7/mentorai-windows","inLanguage":"es","publisher":{"@type":"Organization","name":"Mentorai Windows","url":"https://github.com/belentani7/mentorai-windows"}}</script>
 
 <link rel="canonical" href="https://belentani7.github.io/mentorai-windows/docs.html">
@@ -91,49 +91,25 @@ color:var(--accent2);padding:4px 10px;border-radius:999px;margin:10px 0}
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="site"><div class="wrap" style="display:flex;justify-content:space-between;align-items:baseline;gap:18px;flex-wrap:wrap">
 <div class="brand">mentorai-windows <span>· ecosistema Belentani · WebGL online</span></div>
-<nav class="site" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="docs.html" aria-current="page">Documentación</a><a href="accesibilidad.html">Accesibilidad</a><a href="privacidad.html">Privacidad</a><a href="404.html">404</a></nav>
+<nav class="site" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="docs.html" aria-current="page">Documentación</a><a href="accesibilidad.html">Accesibilidad</a><a href="privacidad.html">Privacidad</a><a href="aviso-legal.html">Aviso legal</a></nav>
 </div></header>
 <main id="contenido"><div class="wrap">
 
 <p class="eyebrow">Documentación</p>
 <h1>Documentación de mentorai-windows</h1>
-<p class="lead">Índice de documentos del repositorio.</p>
+<p class="lead">Aprende informática a tu ritmo, con explicaciones locales y sin ejecutar comandos automáticamente.</p>
+<h2>Primeros pasos</h2>
+<ol><li>Abre la aplicación MentorAI para Windows si ya la tienes instalada.</li><li>Elige un idioma para los mensajes de consulta y selecciona un tema.</li><li>Escribe tu pregunta y pulsa Preguntar o Intro.</li><li>Lee los pasos y los consejos de seguridad antes de actuar.</li></ol>
+<h2>Rutas de aprendizaje</h2>
+<div class="grid"><article class="cell"><h3>Windows</h3><p>Carpetas, terminal y administración básica.</p></article><article class="cell"><h3>Python</h3><p>Conceptos de programación y primeros comandos.</p></article><article class="cell"><h3>Git</h3><p>Control de versiones, ramas y colaboración.</p></article><article class="cell"><h3>Seguridad digital</h3><p>Contraseñas, phishing, cifrado y buenas prácticas.</p></article></div>
+<h2>Professor Mode</h2><p>En la aplicación de escritorio, puedes seleccionar manualmente un área para reconocer texto cuando el motor OCR local esté instalado. Revisa el texto antes de preguntar; Esc cancela la selección.</p>
+<h2>Disponibilidad</h2><p>Este sitio es la guía web. El tutor completo requiere la aplicación de escritorio; no se ejecuta en GitHub Pages.</p>
+<p><a href="privacidad.html">Consulta la privacidad</a> o <a href="index.html">regresa al inicio</a>.</p>
 
 </div></main>
 <footer class="site"><div class="wrap">
 <p>mentorai-windows · WebGL listo para servir online · <a href="index.html">Inicio</a> · <a href="accesibilidad.html">Accesibilidad</a> · <a href="privacidad.html">Privacidad</a></p>
 </div></footer>
-<script>
-(function(){
-  var canvas = document.createElement('canvas');
-  canvas.className = 'webgl-canvas';
-  var container = document.getElementById('contenido');
-  if(container){ container.appendChild(canvas); }
-  try{
-    var gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
-    if(!gl){ canvas.innerHTML = '<p style="color:var(--dim);font-family:var(--mono);padding:12px">WebGL no disponible en este navegador.</p>'; return; }
-    gl.clearColor(0.047,0.043,0.039,1);
-    gl.clear(gl.COLOR_BUFFER_BIT);
-    var vs = gl.createShader(gl.VERTEX_SHADER);
-    gl.shaderSource(vs, 'attribute vec2 p;void main(){gl_Position=vec4(p,0.0,1.0);}');
-    gl.compileShader(vs);
-    var fs = gl.createShader(gl.FRAGMENT_SHADER);
-    gl.shaderSource(fs, 'precision mediump float;uniform vec4 c;void main(){gl_FragColor=c;}');
-    gl.compileShader(fs);
-    var prog = gl.createProgram();
-    gl.attachShader(prog,vs); gl.attachShader(prog,fs); gl.linkProgram(prog);
-    gl.useProgram(prog);
-    var loc = gl.getUniformLocation(prog,'c');
-    gl.uniform4f(loc, 0.549, 0.659, 0.545, 1.0);
-    var buf = gl.createBuffer();
-    gl.bindBuffer(gl.ARRAY_BUFFER,buf);
-    gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
-    var attr = gl.getAttribLocation(prog,'p');
-    gl.enableVertexAttribArray(attr);
-    gl.vertexAttribPointer(attr,2,gl.FLOAT,false,0,0);
-    gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
-  }catch(e){ console.log('WebGL init:', e.message); }
-})();
-</script>
+
 </body>
 </html>
