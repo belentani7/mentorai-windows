@@ -63,8 +63,8 @@
       </div>
       <div class="hero-truth" aria-label="Propiedades verificables">
         <span>100% local · sin telemetría</span>
-        <span>WCAG 2.2 AA</span>
-        <span>Google 2027 best practices</span>
+        <span>Dise?o accesible</span>
+        <span>Aprendizaje a tu ritmo</span>
       </div>
     </div>
   </section>
@@ -120,7 +120,9 @@
 
   <script>
     document.addEventListener('DOMContentLoaded', function () {
-      window.initHeroShader('hero-canvas', '#0ea5e9', '#7c3aed');
+      if (typeof window.initHeroShader === 'function') {
+        window.initHeroShader('hero-canvas', '#0ea5e9', '#7c3aed');
+      }
     });
   </script>
 </body>

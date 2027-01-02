@@ -270,3 +270,30 @@ footer {
   font-size: .9rem;
 }
 footer a { color: var(--cyan); }
+
+/* Responsive production layout: navigation remains reachable without scripts. */
+.hero-canvas-wrapper { background: radial-gradient(ellipse at 30% 20%, #172554, transparent 65%), #05030a; }
+.hero-overlay { width: min(52rem, calc(100% - 2rem)); margin-inline: auto; overflow-wrap: anywhere; }
+.hero-actions a { justify-content: center; }
+.grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); }
+.card { min-width: 0; overflow-wrap: anywhere; }
+.nav .cta, .btn-primary { background: #d4af37; color: #05030a; }
+@media (max-width: 760px) {
+  html { scroll-padding-top: 12px; }
+  .nav { position: relative; display: grid; grid-template-columns: 1fr auto; gap: .25rem .75rem; padding: .5rem 1rem; }
+  .nav .nav-links { grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; gap: .125rem .5rem; }
+  .nav .nav-links a { padding-inline: .5rem; font-size: .86rem; }
+  .nav .cta { grid-column: 2; grid-row: 1; }
+  .hero { min-height: 0; padding: clamp(2.5rem, 10vw, 5rem) 0; }
+  .hero-overlay { padding: clamp(1.25rem, 5vw, 2rem); }
+  .hero h1 { font-size: clamp(2rem, 8vw, 3.5rem); }
+  .hero-truth { letter-spacing: normal; }
+  .section { padding-block: 3rem; }
+}
+@media (max-width: 400px) {
+  .hero-actions { display: grid; grid-template-columns: 1fr; }
+  .nav .nav-links a { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card:hover, .btn-primary:hover, .btn-secondary:hover, .nav .cta:hover { transform: none; }
+}
