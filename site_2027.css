@@ -1,0 +1,27 @@
+/**
+ * site_2027.css — Mejora progresiva de accesibilidad y movimiento para las
+ * páginas complementarias de MentorAI (Material 3 Expressive / Google 2027).
+ * Especificidad baja (:where): respeta el estilo propio de cada documento.
+ */
+:where(html) { scroll-behavior: smooth; scroll-padding-top: 96px; }
+:where(body) { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+:where(h1, h2, h3) { text-wrap: balance; letter-spacing: -0.025em; }
+:where(:focus-visible) { outline: 3px solid #4de8e0; outline-offset: 3px; border-radius: 8px; }
+:where(nav a, header a, footer a, button, .btn, .cta) { min-height: 48px; display: inline-flex; align-items: center; }
+:where(a) { text-underline-offset: 0.2em; }
+:where(a):hover { text-decoration-thickness: 2px; }
+:where(.skip-link) {
+  position: fixed; top: -100px; left: 16px; z-index: 200;
+  background: #d4af37; color: #05030a; padding: 14px 20px;
+  border-radius: 14px; font-weight: 700; text-decoration: none;
+}
+:where(.skip-link):focus { top: 16px; }
+:where(code, pre) { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+:where(pre) { overflow-x: auto; }
+:where(img, svg, canvas) { max-width: 100%; }
+@media (prefers-reduced-motion: reduce) {
+  :where(*) { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+@media (prefers-contrast: more) {
+  :where(a) { text-decoration: underline; }
+}

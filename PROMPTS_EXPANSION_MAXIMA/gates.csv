@@ -13,3 +13,8 @@ mentorai-windows,ramas_absorbidas_por_main,0,0,git merge-base,AUDITORIA_DESPLIEG
 ecosistema,lighthouse_movil,,>=85,lighthouse,report.json,UNVERIFIED
 PROMPTS_EXPANSION_MAXIMA,web_gates,29,29,scripts/check_web_surfaces.py,web_gates.json,VERIFIED
 mentorai-windows,ui_smoke_pyqt5,,PASSED (requiere libGL.so.1),tests/ui_smoke.py,BLOCKERS.md,UNVERIFIED
+mentorai-windows,pytest_quality,48,>=48,pytest,tests/unit/test_engine_and_cli_quality.py,VERIFIED
+mentorai-windows,ruff_quality,0,0,ruff,Makefile,VERIFIED
+mentorai-windows,mypy_quality,0,0,mypy,Makefile,VERIFIED
+mentorai-windows,cobertura_aprendizaje,86,>=80,pytest-cov,tests/unit/test_engine_and_cli_quality.py,VERIFIED
+mentorai-windows,site_2027_css,1,1,python3,site_2027.css,VERIFIED

@@ -13,7 +13,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-from core.security_manager import SecurityManager
+from core.security_manager import SecurityError, SecurityManager
 
 
 @dataclass(frozen=True)
@@ -211,13 +211,13 @@ class LocalStore:
                 question = self.security.decrypt_data(
                     row["question_token"], "history.question"
                 )
-            except Exception:
+            except (SecurityError, ValueError):
                 question = "[No disponible: registro corrupto]"
             try:
                 answer = self.security.decrypt_data(
                     row["answer_token"], "history.answer"
                 )
-            except Exception:
+            except (SecurityError, ValueError):
                 answer = "[No disponible]"
             history.append(
                 HistoryItem(question, answer, str(row["topic"]), str(row["created_at"]))

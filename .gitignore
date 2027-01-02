@@ -43,3 +43,5 @@ htmlcov/
 .aider*
 BIO.md
 REPO.md
+
+.coverage

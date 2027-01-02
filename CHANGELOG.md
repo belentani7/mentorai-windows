@@ -39,6 +39,11 @@
   `web_gates.json`, `SUPERFICIES.md` y `scripts/check_web_surfaces.py`
   (29/29 puertas estáticas). Superficies históricas marcadas `canonical` +
   `noindex` en lugar de borradas (T3).
+- Pasada de calidad máxima sin rotaciones: `ruff` y `mypy` limpios en los
+  módulos tocados, 48 pruebas pytest, cobertura del 86% en
+  `assistant_engine`/`learning_flow`/`local_store`/`mentorai_cli`, y
+  `site_2027.css` con mejora progresiva (skip-link, foco visible, 48 px,
+  `prefers-reduced-motion`/`prefers-contrast`) en las páginas secundarias.
 
 ### Corregido (2026-11-25)
 - `tests/multilingual_tests.py` y `tests/usability_tests_kid.py`: rutas absolutas

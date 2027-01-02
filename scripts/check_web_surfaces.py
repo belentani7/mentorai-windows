@@ -57,28 +57,28 @@ for page in SURFACES:
             hits = SECRET_RE.findall(txt)
             check(f"{rel}:{label}", not hits, f"coincidencias={len(hits)}")
         else:
-            ok = bool(re.search(pat, txt, re.I))
+            ok = bool(re.search(pat, txt, re.IGNORECASE))
             check(f"{rel}:{label}", ok, label)
 
 # Control Room: integridad del catalogo y sintaxis JS
 ctrl = (ROOT / "PROMPTS_EXPANSION_MAXIMA" / "INDEX.html").read_text(encoding="utf-8")
-m = re.search(r'<script id="data" type="application/json">(.*?)</script>', ctrl, re.S)
+m = re.search(r'<script id="data" type="application/json">(.*?)</script>', ctrl, re.DOTALL)
 try:
     data = json.loads(m.group(1)) if m else []
     v3 = sum("BLOQUE V3 OBLIGATORIO" in x.get("prompt", "") for x in data)
     check("control_room:catalogo", len(data) == 407, f"entradas={len(data)}")
     check("control_room:prompts_v3", v3 == 402, f"prompts_v3={v3}")
-except Exception as exc:
+except (json.JSONDecodeError, AttributeError, TypeError, ValueError) as exc:
     check("control_room:catalogo", False, str(exc))
 
-js = re.search(r"<script>\n(.*?)\n</script>", ctrl, re.S)
+js = re.search(r"<script>\n(.*?)\n</script>", ctrl, re.DOTALL)
 if js:
     tmp = ROOT / ".check_web_surfaces.tmp.js"
     tmp.write_text(js.group(1), encoding="utf-8")
     try:
         subprocess.run(["node", "--check", str(tmp)], check=True, capture_output=True)
         check("control_room:js_syntax", True, "node --check")
-    except Exception as exc:
+    except (subprocess.CalledProcessError, OSError) as exc:
         check("control_room:js_syntax", False, str(exc))
     finally:
         tmp.unlink(missing_ok=True)
