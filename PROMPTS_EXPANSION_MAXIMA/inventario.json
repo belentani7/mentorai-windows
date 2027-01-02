@@ -6,9 +6,22 @@
     "historico_triage_2026_10_16": 487,
     "historico_flota_2026_12_31": 383,
     "historico_busqueda_parcial": 115,
-    "github_api_publico_verificado": 60,
+    "github_api_publico_v3_1": 60,
+    "github_api_publico_verificado_ahora": 61,
     "union_dossier_privados_censo + publicos_api": 384,
-    "numero_canonico_cuenta_completa": "UNVERIFIED (inventario autenticado paginado aun no ejecutado; T3)"
+    "numero_canonico_cuenta_completa": "NO VERIFICADO (token autenticado sin visibilidad de privados: x-oauth-scopes vacío)",
+    "numero_canonico_verificado_para_este_token": 61,
+    "query": "gh api --paginate 'user/repos?per_page=100' --jq '.[] | {full_name,private,fork,archived,default_branch}'",
+    "timestamp": "2027-01-02T05:47:37Z",
+    "prueba_paginacion": {
+      "per_page": 100,
+      "page_1_items": 61,
+      "page_2_items": 0,
+      "link_header_on_page_1": false,
+      "exhausted": true
+    },
+    "sha256_instantanea": "1a6824ce6f781473e8a9bc4b57067c8bc12517d809d3558154acb0003ea2d072",
+    "artefacto": "PROMPTS_EXPANSION_MAXIMA/fase0_github.json"
   },
   "conteos": {
     "entradas_indice": 407,
@@ -16,7 +29,9 @@
     "documentos_maestro_v3": 5,
     "github_publicos_api": 60,
     "github_privados_censo": 324,
-    "proyectos_drive": 18
+    "proyectos_drive": 18,
+    "github_visibles_api": 61,
+    "github_privados_visibles_token": 0
   },
   "ramas_observadas": [
     {
@@ -113,32 +128,37 @@
   ],
   "prs_abiertos": [
     {
-      "headRefName": "dependabot/pip/pyqt5-5.15.13",
+      "number": 17,
+      "headRefName": "arena/0644e1d4-mentorai-windows",
+      "title": "v3.1 legacy-grade: biblioteca completa, flujo de aprendizaje y Google 2027 best practices"
+    },
+    {
       "number": 16,
+      "headRefName": "dependabot/pip/pyqt5-5.15.13",
       "title": "build(deps): bump pyqt5 from 5.15.11 to 5.15.13"
     },
     {
-      "headRefName": "dependabot/pip/cryptography-51.0.1",
       "number": 15,
+      "headRefName": "dependabot/pip/cryptography-51.0.1",
       "title": "build(deps): bump cryptography from 50.0.2 to 51.0.1"
     },
     {
-      "headRefName": "repair/2026-11-17-portable-multilingual-tests",
       "number": 12,
+      "headRefName": "repair/2026-11-17-portable-multilingual-tests",
       "title": "fix(tests): portable multilingual suite path on Linux and Windows"
     },
     {
-      "headRefName": "agent/safe-updater-rollback-20261023",
       "number": 3,
+      "headRefName": "agent/safe-updater-rollback-20261023",
       "title": "MentorAI Windows: impedir rollback destructivo sin verificación"
     },
     {
-      "headRefName": "fix/mentor-offline-language-fallback-20261022",
       "number": 2,
+      "headRefName": "fix/mentor-offline-language-fallback-20261022",
       "title": "fix(MentorAI): respuestas localizadas para idiomas no admitidos"
     }
   ],
-  "github_repos_api_count": 0,
+  "github_repos_api_count": 61,
   "vercel_observado_parcial": [
     "noiacore-education",
     "belentani-qr-pro",
