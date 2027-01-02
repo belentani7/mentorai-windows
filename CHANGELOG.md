@@ -15,22 +15,10 @@
   de la CLI y la redacción de secretos en la exportación de apuntes.
 - `plataforma/PLATAFORMA.md` y `docs/ROADMAP.md`: contratos y estado verificado
   de los cinco módulos de la plataforma.
-- `PROMPTS_EXPANSION_MAXIMA/`: biblioteca de 403 prompts de ampliación máxima por
-  proyecto de Google Drive y GitHub, con índice navegable y manifiesto.
-- `PROMPTS_EXPANSION_MAXIMA/` elevada a **v3 legacy-grade**: las 402 fichas de
-  proyecto y el maestro incorporan máquina de estados
-  `DISCOVERED→BUILT→DEPLOYED→VERIFIED→PROMOTED`, agencia T0–T3,
-  dato≠instrucción, puertas numéricas, legal/pedagogía y bloque ejecutable v3.
 - Añadidos `00_PROMPT_V3_COMPACTO_CLI.md` (5.661 caracteres verificados),
   `CONTRATO_EVIDENCIA.md`, `SEGURIDAD_Y_ROTACION.md`, `BLOCKERS.md`, `next.md`,
   `SUPUESTOS.md`, `gates.csv` y `evidencias.jsonl`. El incidente de credenciales
   de Drive queda documentado como `BLOQUEADO · T3` (rotación humana).
-- Superficies elevadas a **v3.1 · Google 2027 best practices**
-  (`docs/GOOGLE_2027_BEST_PRACTICES.md`): `PROMPTS_EXPANSION_MAXIMA/INDEX.html`
-  conserva las 407 entradas y añade Material 3 Expressive adaptado al CANON,
-  tonal surfaces, muelles CSS, 48 px de objetivo, contraste alto, command
-  palette `Ctrl+K`, filtros por arquetipo y panel de verdad; `index.html` y
-  `hero.css` adoptan la misma doctrina sin romper el shader WebGL.
 - `scripts/preview_server.py`: preview estático con lista blanca, cabeceras de
   seguridad y ETag SHA-256; verificado HTTP 200 + sha256 + bloqueo `/.git/config`
   con HTTP 403. `AUDITORIA_DESPLIEGUE_Y_RAMAS.md` documenta el hallazgo T0:

@@ -20,16 +20,14 @@ ALLOWED_EXT = {
     ".html", ".css", ".js", ".json", ".svg", ".png", ".jpg", ".jpeg", ".webp",
     ".ico", ".md", ".csv", ".jsonl", ".webmanifest", ".txt", ".xml",
 }
-ALLOWED_PREFIXES = {
-    "PROMPTS_EXPANSION_MAXIMA/", "assets/", "brand/", "docs/", "plataforma/",
-    "producto/", "site/", "core/", "tests/", "tools/",
-}
-ALLOWED_ROOT_FILES = {
-    "index.html", "404.html", "accesibilidad.html", "accessibility.html",
-    "aviso-legal.html", "docs.html", "privacidad.html", "hero.css", "hero.js",
-    "README.md", "CHANGELOG.md", "SECURITY.md", "BIBLIA.md", "AGENTS.md",
-    "vercel.json", "manifest.webmanifest",
-}
+# The public Pages artifact is the sole source of truth for public routes.
+try:
+    from .build_pages import FILES
+except ImportError:
+    from build_pages import FILES
+
+ALLOWED_ROOT_FILES = frozenset(FILES)
+
 HEADERS = {
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "strict-origin-when-cross-origin",
@@ -53,7 +51,7 @@ def safe_path(raw: str):
     if not str(p).startswith(str(ROOT.resolve()) + os.sep):
         return None
     posix = p.relative_to(ROOT).as_posix()
-    if posix not in ALLOWED_ROOT_FILES and not any(posix.startswith(x) for x in ALLOWED_PREFIXES):
+    if posix not in ALLOWED_ROOT_FILES:
         return None
     if p.suffix.lower() not in ALLOWED_EXT:
         return None
