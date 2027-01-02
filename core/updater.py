@@ -130,7 +130,7 @@ class UpdateManager:
         timestamp = datetime.now().isoformat()
         log_message = f"[{timestamp}] {message}\n"
 
-        with open(self.update_log_path, 'a') as f:
+        with open(self.update_log_path, 'a', encoding='utf-8') as f:
             f.write(log_message)
 
     def get_update_history(self):
@@ -138,7 +138,7 @@ class UpdateManager:
         if not self.update_log_path.exists():
             return []
 
-        with open(self.update_log_path, 'r') as f:
+        with open(self.update_log_path, 'r', encoding='utf-8', errors='replace') as f:
             return f.readlines()
 
     def enable_auto_updates(self):

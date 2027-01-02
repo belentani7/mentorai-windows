@@ -222,7 +222,8 @@ class AssistantEngine:
             "pt": "Ainda não tenho uma explicação específica para essa pergunta. Tente um tema da lista ou termos como CMD, PowerShell, Python, Git, Docker, Android ou segurança.",
             "ca": "Encara no tinc una explicació específica per a aquesta consulta. Prova un tema de la llista o termes com CMD, PowerShell, Python, Git, Docker, Android o seguretat.",
         }
-        fallback = fallback_messages.get(language, fallback_messages["es"])
+        language = language if language in fallback_messages else "es"
+        fallback = fallback_messages[language]
 
         response: dict[str, Any] = {
             "status": "success",
