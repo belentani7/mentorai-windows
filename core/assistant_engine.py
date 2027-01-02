@@ -12,16 +12,15 @@ import json
 import re
 import unicodedata
 from pathlib import Path
-from typing import Any
+from typing import Any, ClassVar
 
 
 class AssistantEngine:
     """Busca explicaciones en la base de conocimiento empaquetada localmente."""
 
     MAX_QUERY_LENGTH = 12_000
-
     # Secuencias curadas: todos los pasos se resuelven contra temas reales.
-    LEARNING_PATHS = {
+    LEARNING_PATHS: ClassVar[dict[str, dict[str, tuple[str, ...] | str]]] = {
         "windows": {
             "title": "Windows desde cero",
             "topics": ("cd", "dir", "ipconfig", "powershell", "Get-Process"),
@@ -111,6 +110,10 @@ class AssistantEngine:
         for pattern in self._SENSITIVE_PATTERNS:
             filtered = pattern.sub("[CONFIDENCIAL]", filtered)
         return filtered
+
+    def redact_sensitive_data(self, text: str) -> str:
+        """API pública de redacción para exportaciones y vistas derivadas."""
+        return self._filter_sensitive_data(text)
 
     def _find_best_match(self, query: str) -> str | None:
         query_normalised = self._normalise(query)

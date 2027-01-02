@@ -1,0 +1,322 @@
+{
+  "version": "1.0.0",
+  "language": "es",
+  "source": "Ejercicios y diagnóstico derivados exclusivamente de los temas instalados en knowledge_base/*.json",
+  "rules": {
+    "executes_commands": false,
+    "asks_personal_data": false,
+    "requires_network": false
+  },
+  "diagnosis": {
+    "intro": "Estas preguntas solo sirven para proponerte un punto de partida. No se guardan respuestas personales ni se ejecuta nada en tu equipo.",
+    "questions": [
+      {
+        "id": "objetivo",
+        "prompt": "¿Qué te gustaría poder hacer primero en el ordenador?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Moverme por carpetas, ver archivos y entender la red local",
+            "weights": {"windows": 3, "python": 0, "git": 0, "security": 1},
+            "rationale": "Tu prioridad encaja con la ruta de Windows y CMD."
+          },
+          {
+            "id": "b",
+            "label": "Escribir mis primeros programas y comprender la consola",
+            "weights": {"windows": 0, "python": 3, "git": 1, "security": 0},
+            "rationale": "Tu prioridad encaja con la ruta de Python."
+          },
+          {
+            "id": "c",
+            "label": "Guardar versiones de mis archivos y colaborar en proyectos",
+            "weights": {"windows": 0, "python": 1, "git": 3, "security": 0},
+            "rationale": "Tu prioridad encaja con la ruta de Git."
+          },
+          {
+            "id": "d",
+            "label": "Proteger mis cuentas, mis archivos y mi conexión",
+            "weights": {"windows": 0, "python": 0, "git": 0, "security": 3},
+            "rationale": "Tu prioridad encaja con la ruta de seguridad digital."
+          }
+        ]
+      },
+      {
+        "id": "experiencia",
+        "prompt": "¿Con cuál de estas situaciones te sientes más cómodo hoy?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Abrir una ventana de CMD o PowerShell y leer lo que muestra",
+            "weights": {"windows": 2, "python": 1, "git": 0, "security": 0},
+            "rationale": "Ya tienes contacto con la terminal de Windows."
+          },
+          {
+            "id": "b",
+            "label": "Probar un script sencillo o imprimir un mensaje en pantalla",
+            "weights": {"windows": 0, "python": 2, "git": 1, "security": 0},
+            "rationale": "Ya has probado nociones básicas de programación."
+          },
+          {
+            "id": "c",
+            "label": "Clonar un repositorio o crear una rama",
+            "weights": {"windows": 0, "python": 0, "git": 2, "security": 0},
+            "rationale": "Ya conoces el flujo básico de Git."
+          },
+          {
+            "id": "d",
+            "label": "Activar la doble autenticación y revisar un correo sospechoso",
+            "weights": {"windows": 0, "python": 0, "git": 0, "security": 2},
+            "rationale": "Ya aplicas hábitos básicos de seguridad."
+          }
+        ]
+      },
+      {
+        "id": "preocupacion",
+        "prompt": "¿Qué te preocupa más al aprender?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Cambiar de carpeta o ejecutar un comando sin saber qué hace",
+            "weights": {"windows": 2, "python": 0, "git": 0, "security": 1},
+            "rationale": "Empezaremos por explicar cada paso antes de que lo escribas tú."
+          },
+          {
+            "id": "b",
+            "label": "No entender los mensajes de error de un programa",
+            "weights": {"windows": 1, "python": 2, "git": 1, "security": 0},
+            "rationale": "La ruta elegida avanza paso a paso con ejemplos visibles."
+          },
+          {
+            "id": "c",
+            "label": "Perder cambios o mezclar versiones de un proyecto",
+            "weights": {"windows": 0, "python": 0, "git": 3, "security": 0},
+            "rationale": "Git tiene ramas y reunión de cambios precisamente para eso."
+          },
+          {
+            "id": "d",
+            "label": "Caer en un enlace falso o compartir un dato sensible",
+            "weights": {"windows": 0, "python": 0, "git": 0, "security": 3},
+            "rationale": "La ruta de seguridad prioriza señales de riesgo y hábitos verificables."
+          }
+        ]
+      }
+    ]
+  },
+  "paths": {
+    "windows": {
+      "title": "Windows desde cero",
+      "lessons": [
+        {
+          "topic": "cd",
+          "exercise": {
+            "prompt": "Según la explicación local, ¿para qué sirve 'cd'?",
+            "options": [
+              "Para cambiar el directorio de trabajo actual",
+              "Para borrar todos los archivos de una carpeta",
+              "Para mostrar la dirección IP del equipo"
+            ],
+            "correct": 0,
+            "explanation": "'cd' son las iniciales de Change Directory: cambia la carpeta en la que estás trabajando, sin borrar ni modificar archivos."
+          }
+        },
+        {
+          "topic": "dir",
+          "exercise": {
+            "prompt": "¿Qué obtienes al escribir 'dir' en el directorio actual?",
+            "options": [
+              "La lista de archivos y subdirectorios de esa carpeta",
+              "Una copia de seguridad automática",
+              "El estado de los servicios de Windows"
+            ],
+            "correct": 0,
+            "explanation": "'dir' muestra los archivos y subdirectorios; con '/p' paging la lista página por página."
+          }
+        },
+        {
+          "topic": "ipconfig",
+          "exercise": {
+            "prompt": "¿Qué información ofrece 'ipconfig'?",
+            "options": [
+              "La configuración actual de red TCP/IP, como la IP local y la puerta de enlace",
+              "La lista de procesos en ejecución",
+              "La contraseña de la cuenta de Windows"
+            ],
+            "correct": 0,
+            "explanation": "'ipconfig' muestra la configuración de red; '/all' añade detalles como la dirección MAC. Nunca muestra contraseñas."
+          }
+        },
+        {
+          "topic": "powershell",
+          "exercise": {
+            "prompt": "¿Qué formato siguen los comandos de PowerShell según el tema instalado?",
+            "options": [
+              "Verbo-Sustantivo, por ejemplo Get-Process",
+              "Solo mayúsculas sin guiones",
+              "Números de instrucción del 1 al 10"
+            ],
+            "correct": 0,
+            "explanation": "PowerShell usa cmdlets con formato Verbo-Sustantivo y es más potente que CMD para administración del sistema."
+          }
+        }
+      ]
+    },
+    "python": {
+      "title": "Primeros pasos programando",
+      "lessons": [
+        {
+          "topic": "python",
+          "exercise": {
+            "prompt": "¿Desde dónde recomienda el tema instalado instalar Python?",
+            "options": [
+              "Desde python.org",
+              "Desde un enlace recibido por correo",
+              "Desde una captura de pantalla"
+            ],
+            "correct": 0,
+            "explanation": "La fuente documentada es python.org; además, el tema explica el uso de pip para librerías."
+          }
+        },
+        {
+          "topic": "print",
+          "exercise": {
+            "prompt": "¿Cuál es la función de print() en Python?",
+            "options": [
+              "Mostrar mensajes o valores en la consola",
+              "Instalar paquetes nuevos",
+              "Apagar el equipo al terminar"
+            ],
+            "correct": 0,
+            "explanation": "print() escribe en pantalla textos o el valor de variables, por ejemplo print('Hola Mundo')."
+          }
+        },
+        {
+          "topic": "git",
+          "exercise": {
+            "prompt": "¿Qué permite Git según la base de conocimiento local?",
+            "options": [
+              "Rastrear cambios en archivos y colaborar con otras personas",
+              "Cifrar automáticamente el disco duro",
+              "Reducir el tamaño de las imágenes"
+            ],
+            "correct": 0,
+            "explanation": "Git es un sistema de control de versiones distribuido: guarda el historial de cambios y facilita la colaboración."
+          }
+        }
+      ]
+    },
+    "git": {
+      "title": "Git y colaboración",
+      "lessons": [
+        {
+          "topic": "git clone",
+          "exercise": {
+            "prompt": "¿Qué hace 'git clone <URL>'?",
+            "options": [
+              "Descarga un repositorio remoto a tu máquina con su historial de cambios",
+              "Borra el repositorio remoto",
+              "Cambia el nombre de la rama principal"
+            ],
+            "correct": 0,
+            "explanation": "clone crea una copia local completa a partir de una URL HTTPS o SSH, incluyendo el historial."
+          }
+        },
+        {
+          "topic": "git branch",
+          "exercise": {
+            "prompt": "¿Para qué sirven las ramas en Git?",
+            "options": [
+              "Para trabajar en una línea independiente sin afectar al código principal",
+              "Para dividir un archivo grande en varios discos",
+              "Para ocultar los commits antiguos"
+            ],
+            "correct": 0,
+            "explanation": "Cada rama es una línea independiente de desarrollo; 'git branch' permite ver las locales y '-a' todas."
+          }
+        },
+        {
+          "topic": "git pull",
+          "exercise": {
+            "prompt": "¿Qué hace 'git pull'?",
+            "options": [
+              "Descarga cambios remotos y los integra en la rama local",
+              "Sube los cambios locales al remoto",
+              "Elimina todas las ramas locales"
+            ],
+            "correct": 0,
+            "explanation": "pull combina fetch y merge: trae los cambios del remoto y los integra en tu rama actual."
+          }
+        },
+        {
+          "topic": "git push",
+          "exercise": {
+            "prompt": "¿Qué orden lógica describe el tema para compartir trabajo con 'git push'?",
+            "options": [
+              "Hacer commits locales y después subir la rama con git push",
+              "Hacer git push antes de tener commits",
+              "Borrar la rama local y luego subir"
+            ],
+            "correct": 0,
+            "explanation": "Primero se registran commits locales y después se suben al repositorio remoto."
+          }
+        }
+      ]
+    },
+    "security": {
+      "title": "Seguridad digital práctica",
+      "lessons": [
+        {
+          "topic": "phishing",
+          "exercise": {
+            "prompt": "¿Qué es el phishing?",
+            "options": [
+              "Un engaño por correo o sitio falso para obtener información sensible",
+              "Un programa para acelerar el ordenador",
+              "Un tipo de copia de seguridad cifrada"
+            ],
+            "correct": 0,
+            "explanation": "El phishing suplanta identidades para robar datos; conviene revisar el remitente y los errores de ortografía."
+          }
+        },
+        {
+          "topic": "password_security",
+          "exercise": {
+            "prompt": "¿Qué recomienda el tema sobre contraseñas fuertes?",
+            "options": [
+              "Al menos 12 caracteres combinando mayúsculas, minúsculas, números y símbolos",
+              "Usar la misma contraseña de 6 caracteres en todos los sitios",
+              "Anotar la contraseña en un archivo de texto del escritorio"
+            ],
+            "correct": 0,
+            "explanation": "La guía local indica mínimo 12 caracteres con variedad de caracteres."
+          }
+        },
+        {
+          "topic": "two_factor_authentication",
+          "exercise": {
+            "prompt": "¿Qué aporta la autenticación de dos factores (2FA)?",
+            "options": [
+              "Una capa extra de verificación además de la contraseña",
+              "Un respaldo automático de todos los archivos",
+              "Ocultar la dirección IP del navegador"
+            ],
+            "correct": 0,
+            "explanation": "2FA exige dos formas de verificación, configurables en la sección de seguridad de la cuenta."
+          }
+        },
+        {
+          "topic": "firewall",
+          "exercise": {
+            "prompt": "¿Cuál es la función de un firewall?",
+            "options": [
+              "Controlar el tráfico de red entrante y saliente y bloquear conexiones no autorizadas",
+              "Comprimir los archivos del sistema",
+              "Mostrar los procesos abiertos en PowerShell"
+            ],
+            "correct": 0,
+            "explanation": "El firewall vigila el tráfico de red; en Windows se activa desde Seguridad de Windows > Firewall."
+          }
+        }
+      ]
+    }
+  }
+}
