@@ -1,4 +1,5 @@
 """Regression: local-data deletion must never follow a symlink outside MentorAI."""
+
 from pathlib import Path
 
 import pytest

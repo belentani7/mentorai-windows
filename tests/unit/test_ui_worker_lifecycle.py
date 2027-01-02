@@ -4,6 +4,7 @@ These tests execute the *actual worker class AST* with a tiny synchronous
 QThread signal double, without importing PyQt5 or accessing a user's desktop.
 Real Windows/Qt UI tests are still required before release.
 """
+
 from __future__ import annotations
 
 import ast
@@ -59,7 +60,8 @@ class FakeQThread:
 def load_workers():
     tree = ast.parse(UI_FILE.read_text(encoding="utf-8"))
     nodes = [
-        node for node in tree.body
+        node
+        for node in tree.body
         if isinstance(node, ast.ClassDef)
         and node.name in {"QueryWorker", "ScreenReadWorker"}
     ]
@@ -71,34 +73,48 @@ def load_workers():
         "ScreenOrchestrator": object,
         "Any": object,
     }
-    exec(compile(ast.Module(body=nodes, type_ignores=[]), str(UI_FILE), "exec"), namespace)
+    exec(
+        compile(ast.Module(body=nodes, type_ignores=[]), str(UI_FILE), "exec"),
+        namespace,
+    )
     return namespace
 
 
 class WorkerLifecycleTests(unittest.TestCase):
     def test_query_result_before_thread_finished(self):
         cls = load_workers()["QueryWorker"]
-        engine = type("Engine", (), {"process_query": lambda self, q, lang: {"q": q, "lang": lang}})()
+        engine = type(
+            "Engine",
+            (),
+            {"process_query": lambda self, q, lang: {"q": q, "lang": lang}},
+        )()
         worker = cls(engine, "consulta", "es")
         events = []
         worker.result_ready.connect(lambda value: events.append(("result", value)))
         worker.finished.connect(lambda: events.append(("thread_finished", None)))
         worker.start()
-        self.assertEqual(events, [
-            ("result", {"q": "consulta", "lang": "es"}),
-            ("thread_finished", None),
-        ])
+        self.assertEqual(
+            events,
+            [
+                ("result", {"q": "consulta", "lang": "es"}),
+                ("thread_finished", None),
+            ],
+        )
 
     def test_query_exception_emits_failure_then_thread_finished(self):
         cls = load_workers()["QueryWorker"]
+
         def fail(*args):
             raise ValueError("offline error")
+
         worker = cls(type("Engine", (), {"process_query": fail})(), "q", "es")
         events = []
         worker.failed.connect(lambda message: events.append(("failed", message)))
         worker.finished.connect(lambda: events.append(("thread_finished", None)))
         worker.start()
-        self.assertEqual(events, [("failed", "offline error"), ("thread_finished", None)])
+        self.assertEqual(
+            events, [("failed", "offline error"), ("thread_finished", None)]
+        )
 
     def test_screen_worker_result_and_failure(self):
         cls = load_workers()["ScreenReadWorker"]
@@ -114,7 +130,9 @@ class WorkerLifecycleTests(unittest.TestCase):
         source = UI_FILE.read_text(encoding="utf-8")
         self.assertEqual(source.count(".result_ready.connect("), 3)
         self.assertEqual(source.count(".finished.connect(self._release_"), 3)
-        self.assertIn("self.topics_list.itemActivated.connect(self._topic_selected)", source)
+        self.assertIn(
+            "self.topics_list.itemActivated.connect(self._topic_selected)", source
+        )
         self.assertIn("self.input_field.setText(self.last_question)", source)
         self.assertIn("event.ignore()", source)
         self.assertNotIn("self.worker.quit()", source)

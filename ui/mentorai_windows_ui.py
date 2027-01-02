@@ -191,7 +191,7 @@ class MentorAIWindow(QMainWindow):
         self.setObjectName("MentorAIWindow")
         self.setWindowTitle("MentorAI — Profesor local de informática")
         self.resize(1280, 820)
-        self.setMinimumSize(960, 640)
+        self.setMinimumSize(820, 560)
 
         self.kb_path = APP_ROOT / "knowledge_base"
         self.engine = AssistantEngine(self.kb_path)
@@ -250,6 +250,7 @@ class MentorAIWindow(QMainWindow):
         self.privacy_badge = QLabel("● DATOS LOCALES")
         self.privacy_badge.setObjectName("PrivacyBadge")
         self.language_combo = QComboBox()
+        self.language_combo.setAccessibleName("Idioma")
         self.language_combo.addItem("Español", "es")
         self.language_combo.addItem("English", "en")
         self.language_combo.addItem("Português", "pt")
@@ -266,6 +267,8 @@ class MentorAIWindow(QMainWindow):
         splitter.setChildrenCollapsible(False)
         splitter.addWidget(self._build_sidebar())
         splitter.addWidget(self._build_workspace())
+        splitter.setStretchFactor(0, 0)
+        splitter.setStretchFactor(1, 1)
         splitter.setSizes([300, 900])
         outer.addWidget(splitter, 1)
 
@@ -278,7 +281,7 @@ class MentorAIWindow(QMainWindow):
     def _build_sidebar(self) -> QWidget:
         sidebar = QFrame()
         sidebar.setObjectName("SideBar")
-        sidebar.setMinimumWidth(260)
+        sidebar.setMinimumWidth(220)
         layout = QVBoxLayout(sidebar)
         layout.setContentsMargins(20, 24, 20, 20)
         layout.setSpacing(12)
@@ -288,6 +291,7 @@ class MentorAIWindow(QMainWindow):
         layout.addWidget(topics_title)
         self.topic_search = QLineEdit()
         self.topic_search.setPlaceholderText("Filtrar temas…")
+        self.topic_search.setAccessibleName("Buscar temas")
         self.topic_search.setClearButtonEnabled(True)
         self.topic_search.textChanged.connect(self._filter_topics)
         layout.addWidget(self.topic_search)
@@ -325,7 +329,7 @@ class MentorAIWindow(QMainWindow):
     def _build_workspace(self) -> QWidget:
         workspace = QWidget()
         layout = QVBoxLayout(workspace)
-        layout.setContentsMargins(32, 28, 32, 28)
+        layout.setContentsMargins(24, 22, 24, 22)
         layout.setSpacing(18)
 
         intro = QLabel("¿Qué quieres entender hoy?")
@@ -335,6 +339,7 @@ class MentorAIWindow(QMainWindow):
             "Pregunta por pasos concretos. MentorAI explica; tú mantienes el control."
         )
         hint.setObjectName("WorkspaceHint")
+        hint.setWordWrap(True)
         layout.addWidget(hint)
 
         self.response_text = QTextBrowser()
@@ -371,7 +376,8 @@ class MentorAIWindow(QMainWindow):
 
         professor = QGroupBox("Professor Mode · lectura bajo tu orden")
         professor.setObjectName("ProfessorBox")
-        professor_layout = QHBoxLayout(professor)
+        professor_layout = QVBoxLayout(professor)
+        professor_actions = QHBoxLayout()
         professor_hint = QLabel(
             "Atajo Ctrl+Shift+M: congela una imagen temporal y seleccionas el texto. "
             "Esc cancela. No se guarda ni se envía."
@@ -391,8 +397,9 @@ class MentorAIWindow(QMainWindow):
         )
         self.area_button.clicked.connect(self.arm_professor_mode)
         professor_layout.addWidget(professor_hint, 1)
-        professor_layout.addWidget(self.focused_button)
-        professor_layout.addWidget(self.area_button)
+        professor_actions.addWidget(self.focused_button)
+        professor_actions.addWidget(self.area_button)
+        professor_layout.addLayout(professor_actions)
         layout.addWidget(professor)
 
         return workspace
@@ -718,7 +725,21 @@ class MentorAIWindow(QMainWindow):
         #SecondaryButton { background: #dce8df; color: #234e45; border: 1px solid #b8cdbd; }
         #SecondaryButton:hover { background: #c9ddd0; }
         #ProfessorBox { background: #eaf0e9; border: 1px solid #c0d1c0; border-radius: 7px; color: #234e45; padding: 8px; }
-        #StatusBar { background: #e8e4da; color: #56716b; }
+        #StatusBar { background: #e8e4da; color: #34554d; padding: 3px 8px; }
+        QSplitter::handle { background: #d4cec2; width: 3px; }
+        QSplitter::handle:hover { background: #2c7465; }
+        QPushButton:focus, QListWidget:focus, QTextBrowser:focus {
+            border: 2px solid #2c7465;
+        }
+        #PrimaryButton:focus { border: 2px solid #173b3a; background: #235f53; }
+        #QuietButton:focus, #SecondaryButton:focus { border: 2px solid #2c7465; }
+        QPushButton:disabled { color: #52665f; background: #e3e7e1; }
+        QComboBox QAbstractItemView { background: #fffdf8; color: #173b3a; selection-background-color: #c1d4c8; selection-color: #173b3a; }
+        QScrollBar:vertical { width: 12px; background: #f0ede6; }
+        QScrollBar::handle:vertical { background: #8ca49b; min-height: 28px; border-radius: 5px; }
+        QScrollBar::handle:vertical:hover { background: #557a6e; }
+        QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
+        QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical { background: none; }
         """
 
 
