@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Offline language and knowledge coverage contract, not a translation audit."""
+
 from pathlib import Path
 import sys
 

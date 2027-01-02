@@ -59,3 +59,19 @@ if __name__ == "__main__":
     test_engine()
     test_unsupported_language_uses_spanish_explanation()
     test_offline_questions_do_not_echo_secret_identifiers()
+
+
+def test_natural_language_learning_intents():
+    engine = AssistantEngine(ROOT / "knowledge_base")
+    for language, query, expected in (
+        ("es", "Como cambio de carpeta?", "cd"),
+        ("pt", "Como mudo de pasta?", "cd"),
+        ("en", "How do I change directory?", "cd"),
+        ("ca", "Com canvio de carpeta?", "cd"),
+        ("es", "Como instalo un programa?", "install_program"),
+        ("en", "How do I install a program?", "install_program"),
+    ):
+        result = engine.process_query(query, language)
+        assert result["matched_term"] == expected
+        assert result["steps"]
+        assert result["security_tips"]

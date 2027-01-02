@@ -27,6 +27,8 @@ def main() -> int:
         ("powershel", "powershell"),
         ("pyton", "python"),
         ("andorid", "android"),
+        ("¿Cómo cambio de carpeta?", "cd"),
+        ("¿Cómo instalo un programa?", "install_program"),
     ):
         answer = engine.process_query(query)
         assert answer["matched_term"] == topic, (query, answer["matched_term"])
@@ -35,13 +37,7 @@ def main() -> int:
         assert answer["security_tips"], f"Faltan consejos de seguridad para {query}"
         checked += 1
 
-    # Measure actual coverage; a generic fallback is not a successful lesson.
-    unsupported = ("¿Cómo cambio de carpeta?", "¿Cómo instalo un programa?")
-    gaps = [q for q in unsupported if engine.process_query(q)["matched_term"] is None]
-    print(f"PASS: {checked} consultas y errores tipográficos con tema, pasos y seguridad")
-    print(f"Cobertura pendiente de lenguaje natural: {len(gaps)}/{len(unsupported)}")
-    for query in gaps:
-        print(f"  SIN TEMA: {query}")
+    print(f"PASS: {checked} consultas con tema, pasos y seguridad")
     print("No se ha probado interfaz, accesibilidad ni comprensión de menores reales.")
     return 0
 

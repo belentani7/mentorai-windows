@@ -53,6 +53,29 @@ class AssistantEngine:
         },
     }
 
+    INTENT_ALIASES: ClassVar[dict[str, tuple[str, ...]]] = {
+        "cd": (
+            "cambiar de carpeta",
+            "cambio de carpeta",
+            "mudar de pasta",
+            "mudo de pasta",
+            "change directory",
+            "change folder",
+            "canviar de carpeta",
+            "canvio de carpeta",
+        ),
+        "install_program": (
+            "instalar un programa",
+            "instalo un programa",
+            "instalar um programa",
+            "instalo um programa",
+            "install a program",
+            "install an application",
+            "instal·lar un programa",
+            "instal·lo un programa",
+        ),
+    }
+
     _SENSITIVE_PATTERNS = (
         re.compile(r"(?i)\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b"),
         re.compile(r"\b(?:\d[ -]*?){13,19}\b"),
@@ -130,6 +153,17 @@ class AssistantEngine:
         ]
         if exact:
             return max(exact, key=lambda item: item[1])[0]
+
+        aliases = [
+            (key, len(alias))
+            for key, phrases in self.INTENT_ALIASES.items()
+            if key in self.knowledge_base
+            for phrase in phrases
+            if (alias := self._normalise(phrase))
+            and re.search(r"(?<!\w)" + re.escape(alias) + r"(?!\w)", query_normalised)
+        ]
+        if aliases:
+            return max(aliases, key=lambda item: item[1])[0]
 
         query_tokens = set(re.findall(r"[a-z0-9+#.-]+", query_normalised))
         ranked: list[tuple[float, str]] = []
