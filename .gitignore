@@ -45,3 +45,6 @@ BIO.md
 REPO.md
 
 .coverage
+
+# Internal development library lives in private storage.
+/PROMPTS_EXPANSION_MAXIMA/

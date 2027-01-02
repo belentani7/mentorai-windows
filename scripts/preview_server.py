@@ -1,34 +1,27 @@
 #!/usr/bin/env python3
-"""Servidor estático de preview para la superficie elevated v3.1.
+"""Public static preview; request data is never interpreted as a filesystem path."""
+from __future__ import annotations
 
-- Escucha en 0.0.0.0 (requerido por el proxy de preview).
-- Lista blanca de rutas y extensiones: nunca sirve .git, secretos ni código Python.
-- Cabeceras de seguridad equivalentes a vercel.json.
-- Uso: python3 scripts/preview_server.py [puerto]
-"""
 import hashlib
 import http.server
-import mimetypes
-import os
 import sys
 from pathlib import Path
+from types import MappingProxyType
+
+try:
+    from .build_pages import FILES
+except ImportError:
+    from build_pages import FILES
 
 ROOT = Path(__file__).resolve().parent.parent
-PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8765
-
-ALLOWED_EXT = {
-    ".html", ".css", ".js", ".json", ".svg", ".png", ".jpg", ".jpeg", ".webp",
-    ".ico", ".md", ".csv", ".jsonl", ".webmanifest", ".txt", ".xml",
-}
-ALLOWED_PREFIXES = {
-    "PROMPTS_EXPANSION_MAXIMA/", "assets/", "brand/", "docs/", "plataforma/",
-    "producto/", "site/", "core/", "tests/", "tools/",
-}
-ALLOWED_ROOT_FILES = {
-    "index.html", "404.html", "accesibilidad.html", "accessibility.html",
-    "aviso-legal.html", "docs.html", "privacidad.html", "hero.css", "hero.js",
-    "README.md", "CHANGELOG.md", "SECURITY.md", "BIBLIA.md", "AGENTS.md",
-    "vercel.json", "manifest.webmanifest",
+CONTENT_TYPES = {
+    ".html": "text/html; charset=utf-8",
+    ".css": "text/css; charset=utf-8",
+    ".js": "application/javascript; charset=utf-8",
+    ".svg": "image/svg+xml",
+    ".webmanifest": "application/manifest+json; charset=utf-8",
+    ".txt": "text/plain; charset=utf-8",
+    ".xml": "application/xml; charset=utf-8",
 }
 HEADERS = {
     "X-Content-Type-Options": "nosniff",
@@ -44,48 +37,59 @@ HEADERS = {
 }
 
 
+def public_assets():
+    """Snapshot only build-defined public files, independent of HTTP requests."""
+    assets = {}
+    for name in FILES:
+        path = (ROOT / name).resolve(strict=True)
+        if not path.is_relative_to(ROOT) or not path.is_file():
+            raise ValueError(f"Invalid public asset: {name}")
+        content = path.read_bytes()
+        content_type = CONTENT_TYPES[path.suffix]
+        headers = (
+            ("Content-Type", content_type),
+            ("Content-Length", str(len(content))),
+            ("ETag", '"' + hashlib.sha256(content).hexdigest()[:32] + '"'),
+        )
+        assets["/" + name] = (path, content, headers)
+    assets["/"] = assets["/index.html"]
+    return MappingProxyType(assets)
+
+
+ASSETS = public_assets()
+
+
+def lookup(raw: str):
+    return ASSETS.get(raw.split("?", 1)[0])
+
+
 def safe_path(raw: str):
-    rel = raw.split("?", 1)[0].split("#", 1)[0].lstrip("/") or "index.html"
-    rel = os.path.normpath(rel)
-    if rel.startswith("..") or os.path.isabs(rel):
-        return None
-    p = (ROOT / rel).resolve()
-    if not str(p).startswith(str(ROOT.resolve()) + os.sep):
-        return None
-    posix = p.relative_to(ROOT).as_posix()
-    if posix not in ALLOWED_ROOT_FILES and not any(posix.startswith(x) for x in ALLOWED_PREFIXES):
-        return None
-    if p.suffix.lower() not in ALLOWED_EXT:
-        return None
-    return p if p.is_file() else None
+    entry = lookup(raw)
+    return entry[0] if entry is not None else None
 
 
-class Handler(http.server.SimpleHTTPRequestHandler):
-    def do_GET(self):
-        p = safe_path(self.path)
-        if p is None:
+class Handler(http.server.BaseHTTPRequestHandler):
+    def respond(self, send_body: bool):
+        entry = lookup(self.path)
+        if entry is None:
             self.send_error(403, "Not in preview allowlist")
             return
-        body = p.read_bytes()
-        ctype = mimetypes.guess_type(p.name)[0] or "application/octet-stream"
-        if ctype.startswith("text/") or ctype in ("application/json", "application/javascript"):
-            ctype += "; charset=utf-8"
+        _, body, headers = entry
         self.send_response(200)
-        self.send_header("Content-Type", ctype)
-        self.send_header("Content-Length", str(len(body)))
-        self.send_header("ETag", '"' + hashlib.sha256(body).hexdigest()[:32] + '"')
-        for k, v in HEADERS.items():
-            self.send_header(k, v)
+        for key, value in (*headers, *HEADERS.items()):
+            self.send_header(key, value)
         self.end_headers()
-        try:
-            self.wfile.write(body)
-        except (BrokenPipeError, ConnectionResetError):
-            pass  # cliente cerró la conexión antes de recibir el cuerpo completo
+        if send_body:
+            try:
+                self.wfile.write(body)
+            except (BrokenPipeError, ConnectionResetError):
+                pass
 
-    do_HEAD = do_GET
+    def do_GET(self):
+        self.respond(True)
 
-    def log_message(self, fmt, *args):
-        sys.stderr.write("[preview] " + (fmt % args) + "\n")
+    def do_HEAD(self):
+        self.respond(False)
 
 
 class Server(http.server.ThreadingHTTPServer):
@@ -93,6 +97,7 @@ class Server(http.server.ThreadingHTTPServer):
 
 
 if __name__ == "__main__":
-    srv = Server(("0.0.0.0", PORT), Handler)
-    print(f"PREVIEW LISTENING 0.0.0.0:{PORT} root={ROOT}", flush=True)
-    srv.serve_forever()
+    port = int(sys.argv[1]) if len(sys.argv) > 1 else 8765
+    with Server(("0.0.0.0", port), Handler) as srv:
+        print(f"PREVIEW LISTENING 0.0.0.0:{port}", flush=True)
+        srv.serve_forever()
