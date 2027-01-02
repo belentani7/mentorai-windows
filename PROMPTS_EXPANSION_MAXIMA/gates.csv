@@ -1,0 +1,15 @@
+proyecto,puerta,valor_medido,umbral,herramienta,artefacto,estado
+PROMPTS_EXPANSION_MAXIMA,compact_cli_chars,5661,<=6000,wc -m,00_PROMPT_V3_COMPACTO_CLI.md,VERIFIED
+PROMPTS_EXPANSION_MAXIMA,prompts_v3,402,402,python3,MANIFEST.json,VERIFIED
+PROMPTS_EXPANSION_MAXIMA,secretos_reales,0,0,regex+grep,INDEX.html,VERIFIED
+mentorai-windows,pytest,35,>=35,pytest,tests/unit/test_learning_flow.py,VERIFIED
+ecosistema,inventario_cuenta_completo,,paginar_hasta_el_final,GitHub API,inventario.json,UNVERIFIED
+ecosistema,despliegues_16_http200,,16/16 + sha256 + captura,curl,evidencias.jsonl,UNVERIFIED
+ecosistema,rotacion_credenciales,,3 PAT + vcp rotados,humano T3,SEGURIDAD_Y_ROTACION.md,BLOCKED
+PROMPTS_EXPANSION_MAXIMA,index_html_v31,407,407,python3,INDEX.html,VERIFIED
+PROMPTS_EXPANSION_MAXIMA,preview_http200,200,200,curl,evidencias.jsonl,VERIFIED
+PROMPTS_EXPANSION_MAXIMA,preview_allowlist_403,403,403,curl,scripts/preview_server.py,VERIFIED
+mentorai-windows,ramas_absorbidas_por_main,0,0,git merge-base,AUDITORIA_DESPLIEGUE_Y_RAMAS.md,VERIFIED
+ecosistema,lighthouse_movil,,>=85,lighthouse,report.json,UNVERIFIED
+PROMPTS_EXPANSION_MAXIMA,web_gates,29,29,scripts/check_web_surfaces.py,web_gates.json,VERIFIED
+mentorai-windows,ui_smoke_pyqt5,,PASSED (requiere libGL.so.1),tests/ui_smoke.py,BLOCKERS.md,UNVERIFIED

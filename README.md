@@ -32,7 +32,15 @@ La CLI de respaldo comparte el mismo motor y almacén local. Incluye **rutas gui
 python cli\mentorai_cli.py
 ```
 
-En el menú, elige **8. Rutas de aprendizaje** y selecciona una ruta. Cada paso muestra un tema consultable en MentorAI; no ejecuta comandos ni necesita conexión de red.
+En el menú, elige **8. Rutas de aprendizaje** para recorrer el flujo completo, sin conexión de red ni ejecución de comandos:
+
+1. **Diagnóstico de partida**: tres preguntas de objetivo, experiencia y preocupación que proponen una ruta sin guardar respuestas personales.
+2. **Lección**: explicación, pasos y consejos de seguridad leídos de la base de conocimiento instalada (`knowledge_base/*.json`); los pasos se muestran para leer, nunca se ejecutan.
+3. **Comprobación de comprensión**: ejercicio determinista definido en `data/curriculum.json` con corrección y explicación inmediata.
+4. **Progreso local**: al acertar se marca el tema en el mismo SQLite cifrado que usa la interfaz; repetir un acierto no duplica puntos.
+5. **Exportar apuntes**: genera Markdown en la ruta que elijas con los temas entendidos y, si se solicita, las consultas locales redactadas.
+
+Los contratos de los cinco módulos están en `plataforma/PLATAFORMA.md` y su verificación en `tests/unit/test_learning_flow.py`. El currículo se valida al cargar: si un tema no existe en la base de conocimiento, la aplicación falla en lugar de ofrecer una ruta rota.
 
 La aplicación crea sus datos de usuario en `%LOCALAPPDATA%\MentorAI` en Windows. El directorio contiene SQLite local, la clave protegida y los archivos auxiliares de SQLite. No se debe copiar la clave a otro equipo.
 

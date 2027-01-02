@@ -112,6 +112,10 @@ class AssistantEngine:
             filtered = pattern.sub("[CONFIDENCIAL]", filtered)
         return filtered
 
+    def redact_sensitive_data(self, text: str) -> str:
+        """API pública de redacción para exportaciones y vistas derivadas."""
+        return self._filter_sensitive_data(text)
+
     def _find_best_match(self, query: str) -> str | None:
         query_normalised = self._normalise(query)
         if not query_normalised:

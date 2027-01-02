@@ -127,6 +127,21 @@ class LocalStore:
             )
         )
 
+    def get_completed_topics(self) -> list[str]:
+        """Devuelve la lista de temas marcados como entendidos, sin crear registros."""
+        with self._connect() as connection:
+            row = connection.execute(
+                "SELECT completed_topics FROM progress WHERE user_id = ?",
+                (self.USER_ID,),
+            ).fetchone()
+        if not row or not row["completed_topics"]:
+            return []
+        try:
+            completed = json.loads(row["completed_topics"])
+        except (ValueError, TypeError):
+            return []
+        return [str(topic) for topic in completed if isinstance(topic, str)]
+
     def record_query(
         self, question: str, answer: str, topic: str = "General"
     ) -> Progress:

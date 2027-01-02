@@ -1,0 +1,3827 @@
+{
+  "corte": "2027-01-02",
+  "version": "v3.1-legacy-grade",
+  "alcance": "dossier PROMPTS_EXPANSION_MAXIMA + repo mentorai-windows",
+  "reconciliacion": {
+    "historico_triage_2026_10_16": 487,
+    "historico_flota_2026_12_31": 383,
+    "historico_busqueda_parcial": 115,
+    "github_api_publico_verificado": 60,
+    "union_dossier_privados_censo + publicos_api": 384,
+    "numero_canonico_cuenta_completa": "UNVERIFIED (inventario autenticado paginado aun no ejecutado; T3)"
+  },
+  "conteos": {
+    "entradas_indice": 407,
+    "prompts_proyecto_v3": 402,
+    "documentos_maestro_v3": 5,
+    "github_publicos_api": 60,
+    "github_privados_censo": 324,
+    "proyectos_drive": 18
+  },
+  "ramas_observadas": [
+    {
+      "name": "agent/safe-updater-rollback-20261023",
+      "sha": "74da9d7d4d4dacddc119cbc08e66cf3fd33da097",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": false,
+      "pr_abierto": 3
+    },
+    {
+      "name": "dependabot/github_actions/actions/checkout-7",
+      "sha": "49fdd2b1b16e733878d2ce081c32e974af42f29a",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": false,
+      "pr_abierto": null
+    },
+    {
+      "name": "dependabot/github_actions/actions/setup-python-7",
+      "sha": "2e0a17bba2f089cdfeadfbd02d31899edb393715",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": false,
+      "pr_abierto": null
+    },
+    {
+      "name": "dependabot/github_actions/actions/upload-artifact-7",
+      "sha": "92fb75b62d670b8165839615b0c3eceeac2cd0d9",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": false,
+      "pr_abierto": null
+    },
+    {
+      "name": "dependabot/github_actions/gitleaks/gitleaks-action-3",
+      "sha": "7912f6c270b5b7aaaaa74eaf8e3a2e2752e5804b",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": false,
+      "pr_abierto": null
+    },
+    {
+      "name": "dependabot/pip/cryptography-51.0.1",
+      "sha": "a706361af54add1e336bf167f7b0249dfb0344a4",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": false,
+      "pr_abierto": 15
+    },
+    {
+      "name": "dependabot/pip/pillow-13.0.0",
+      "sha": "6ef3cf572bf829325031a3757ef7673bec77d3aa",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": false,
+      "pr_abierto": null
+    },
+    {
+      "name": "dependabot/pip/pyinstaller-6.22.3",
+      "sha": "85ef1c76b877f69dc3bdc3b239d1f094b427357d",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": false,
+      "pr_abierto": null
+    },
+    {
+      "name": "dependabot/pip/pyqt5-5.15.13",
+      "sha": "4184d52d80e6d87893ec44e28f692c1acc468fcf",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": false,
+      "pr_abierto": 16
+    },
+    {
+      "name": "fix/mentor-offline-language-fallback-20261022",
+      "sha": "3980f5e3b1cb7b4346a79cbf3ececa82eecd6ae0",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": false,
+      "pr_abierto": 2
+    },
+    {
+      "name": "fix/ui-tailwind-format-y-aider-gitignore",
+      "sha": "79502cfcf08c1a47d00017226bae0e8ae40a8cd4",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": false,
+      "pr_abierto": null
+    },
+    {
+      "name": "main",
+      "sha": "0388b7e6816cc234e9fe0478933625d103c94eaa",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": true,
+      "pr_abierto": null
+    },
+    {
+      "name": "repair/2026-11-17-portable-multilingual-tests",
+      "sha": "18dacb340e784496ff5f971172357af32ccbad1e",
+      "protegida": "UNVERIFIED",
+      "ancestro_de_main": false,
+      "pr_abierto": 12
+    }
+  ],
+  "prs_abiertos": [
+    {
+      "headRefName": "dependabot/pip/pyqt5-5.15.13",
+      "number": 16,
+      "title": "build(deps): bump pyqt5 from 5.15.11 to 5.15.13"
+    },
+    {
+      "headRefName": "dependabot/pip/cryptography-51.0.1",
+      "number": 15,
+      "title": "build(deps): bump cryptography from 50.0.2 to 51.0.1"
+    },
+    {
+      "headRefName": "repair/2026-11-17-portable-multilingual-tests",
+      "number": 12,
+      "title": "fix(tests): portable multilingual suite path on Linux and Windows"
+    },
+    {
+      "headRefName": "agent/safe-updater-rollback-20261023",
+      "number": 3,
+      "title": "MentorAI Windows: impedir rollback destructivo sin verificación"
+    },
+    {
+      "headRefName": "fix/mentor-offline-language-fallback-20261022",
+      "number": 2,
+      "title": "fix(MentorAI): respuestas localizadas para idiomas no admitidos"
+    }
+  ],
+  "github_repos_api_count": 0,
+  "vercel_observado_parcial": [
+    "noiacore-education",
+    "belentani-qr-pro",
+    "belentani-zion",
+    "arte-que-veste",
+    "aprende-brasil",
+    "assurance-pvcu",
+    "pvc-u-frontend",
+    "deploy-studio"
+  ],
+  "vercel_inventario_completo": "UNVERIFIED (paginacion truncada + egress bloqueado)",
+  "estados": [
+    "DISCOVERED",
+    "BUILT",
+    "DEPLOYED",
+    "VERIFIED",
+    "PROMOTED",
+    "UNVERIFIED",
+    "BLOCKED"
+  ],
+  "prompts": [
+    {
+      "id": "v3-full",
+      "title": "PROMPT V3 LEGACY-GRADE (íntegro)",
+      "file": "00_PROMPT_V3_LEGACY_GRADE.md",
+      "source": "MAESTRO",
+      "group": "Doctrina v3",
+      "arch": "legacy-v3",
+      "summary": "Fuente canónica v3: verdad, agencia T0-T3, dato≠instrucción, puertas duras, legal y legado"
+    },
+    {
+      "id": "v3-compact",
+      "title": "PROMPT V3 COMPACTO CLI · 5.661 caracteres",
+      "file": "00_PROMPT_V3_COMPACTO_CLI.md",
+      "source": "MAESTRO",
+      "group": "Doctrina v3",
+      "arch": "legacy-v3",
+      "summary": "Versión compacta verificada para flujos con límite de caracteres"
+    },
+    {
+      "id": "contract",
+      "title": "CONTRATO DE EVIDENCIA · estados y esquemas",
+      "file": "CONTRATO_EVIDENCIA.md",
+      "source": "MAESTRO",
+      "group": "Gobernanza",
+      "arch": "legacy-v3",
+      "summary": "DISCOVERED→VERIFIED→PROMOTED, evidencias.jsonl, gates.csv, T0-T3"
+    },
+    {
+      "id": "security",
+      "title": "INCIDENTE DE CREDENCIALES · orden T3",
+      "file": "SEGURIDAD_Y_ROTACION.md",
+      "source": "MAESTRO",
+      "group": "Gobernanza",
+      "arch": "legacy-v3",
+      "summary": "Rotación humana, purge, push protection, DPIA, AI Act, fuentes normativas"
+    },
+    {
+      "id": "universal",
+      "title": "PROMPT MAESTRO UNIVERSAL v3",
+      "file": "00_PROMPT_MAESTRO_UNIVERSAL.md",
+      "source": "MAESTRO",
+      "group": "Doctrina v3",
+      "arch": "legacy-v3",
+      "summary": "Adaptación operativa v3 con assets reales de Drive y canon visual"
+    },
+    {
+      "id": "gh-public-BELENTANI-JUDAS-ERA-FULLSTACK",
+      "title": "BELENTANI-JUDAS-ERA-FULLSTACK",
+      "file": "GITHUB_PUBLICO/BELENTANI-JUDAS-ERA-FULLSTACK.md",
+      "source": "GitHub público",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "Portada provisional del canon Judas Era: declara la obra como un canon editorial a través de veinte mundos visuales. Todavía sin código."
+    },
+    {
+      "id": "gh-public-Belentani",
+      "title": "Belentani",
+      "file": "GITHUB_PUBLICO/Belentani.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "What i do when the world sleeps"
+    },
+    {
+      "id": "gh-public-Belentani.cv-ai",
+      "title": "Belentani.cv-ai",
+      "file": "GITHUB_PUBLICO/Belentani.cv-ai.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "comercio",
+      "summary": "AI-powered document studio — CVs, cover letters, presentations. €0.99 one-time, GDPR compliant, AES-256"
+    },
+    {
+      "id": "gh-public-Cruzando-el-charco",
+      "title": "Cruzando-el-charco",
+      "file": "GITHUB_PUBLICO/Cruzando-el-charco.md",
+      "source": "GitHub público",
+      "group": "02 EDUCATIVA",
+      "arch": "social",
+      "summary": "Guía multilingüe y accesible para personas LGTBIQ+ migrantes en Barcelona y Sitges: 72 recursos revisados y teléfonos de urgencia visibles sin JavaScript."
+    },
+    {
+      "id": "gh-public-ManosAbiertas",
+      "title": "ManosAbiertas",
+      "file": "GITHUB_PUBLICO/ManosAbiertas.md",
+      "source": "GitHub público",
+      "group": "02 EDUCATIVA",
+      "arch": "social",
+      "summary": "Institución mínima para personas migrantes en Barcelona: cursos, generador de CV y recursos en abierto, sin matrícula ni datos personales."
+    },
+    {
+      "id": "gh-public-OmniRoute",
+      "title": "OmniRoute",
+      "file": "GITHUB_PUBLICO/OmniRoute.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "diseno",
+      "summary": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aw"
+    },
+    {
+      "id": "gh-public-ace-step-ui",
+      "title": "ace-step-ui",
+      "file": "GITHUB_PUBLICO/ace-step-ui.md",
+      "source": "GitHub público",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "🎵 The Ultimate Open Source Suno Alternative - Professional UI for ACE-Step 1.5 AI Music Generation. Free, local, unlimited. Stop paying for Suno!"
+    },
+    {
+      "id": "gh-public-agent-linux",
+      "title": "agent-linux",
+      "file": "GITHUB_PUBLICO/agent-linux.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "educativa",
+      "summary": "Reproducible Ubuntu developer environment with PowerShell, Claude Code, OpenClaw, browser automation, MCP templates and repo editing tools."
+    },
+    {
+      "id": "gh-public-aprende-brasil",
+      "title": "aprende-brasil",
+      "file": "GITHUB_PUBLICO/aprende-brasil.md",
+      "source": "GitHub público",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "Alfabetización en portugués brasileño: 205 módulos en cinco etapas, en React estático, con el progreso en el navegador y sin pedir datos."
+    },
+    {
+      "id": "gh-public-arte-que-veste",
+      "title": "arte-que-veste",
+      "file": "GITHUB_PUBLICO/arte-que-veste.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "comercio",
+      "summary": "Arte Que Veste - moda autoral y arte vestible; catalogo y tienda creativa."
+    },
+    {
+      "id": "gh-public-assurance-pvcu",
+      "title": "assurance-pvcu",
+      "file": "GITHUB_PUBLICO/assurance-pvcu.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio unificado de 10 proyectos de validacion continua y evidencia: PVC-U, ProofMesh, Evidence Ledger y mas."
+    },
+    {
+      "id": "gh-public-belentani-design",
+      "title": "belentani-design",
+      "file": "GITHUB_PUBLICO/belentani-design.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "diseno",
+      "summary": "Sistema de diseño del estate belentani7: tokens, componentes y temas."
+    },
+    {
+      "id": "gh-public-belentani-forge",
+      "title": "belentani-forge",
+      "file": "GITHUB_PUBLICO/belentani-forge.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Motor autónomo de proyectos: escanea, clasifica, construye, termina y reporta sobre todo un ecosistema de repos. Python, solo librería estándar."
+    },
+    {
+      "id": "gh-public-belentani-judas-web",
+      "title": "belentani-judas-web",
+      "file": "GITHUB_PUBLICO/belentani-judas-web.md",
+      "source": "GitHub público",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "Creative OS web del universo Judas: la interfaz y el sistema narrativo de la era, autocontenido."
+    },
+    {
+      "id": "gh-public-belentani-omega-immersive-portal",
+      "title": "belentani-omega-immersive-portal",
+      "file": "GITHUB_PUBLICO/belentani-omega-immersive-portal.md",
+      "source": "GitHub público",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "Portal inmersivo 3D del universo Belentani."
+    },
+    {
+      "id": "gh-public-belentani-portfolio",
+      "title": "belentani-portfolio",
+      "file": "GITHUB_PUBLICO/belentani-portfolio.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "marca",
+      "summary": "Portfolio de Pedro Belentani - AI Systems, Trust & Safety, creative tech."
+    },
+    {
+      "id": "gh-public-belentani-webgl-engine",
+      "title": "belentani-webgl-engine",
+      "file": "GITHUB_PUBLICO/belentani-webgl-engine.md",
+      "source": "GitHub público",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "webgl3d",
+      "summary": "Interactive artistic galaxy engine built with Three.js, GLSL, Vite and Web Audio, with adaptive graphics quality for Intel UHD 620."
+    },
+    {
+      "id": "gh-public-belentani.es",
+      "title": "belentani.es",
+      "file": "GITHUB_PUBLICO/belentani.es.md",
+      "source": "GitHub público",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "webgl3d",
+      "summary": "Belentani.es - Unified artist hub for Belentani: immersive 3D portfolio, music catalog, and narrative universe"
+    },
+    {
+      "id": "gh-public-belentani7",
+      "title": "belentani7",
+      "file": "GITHUB_PUBLICO/belentani7.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "servicio",
+      "summary": "Profile — AI systems with evaluation gates, audit trails and interfaces that hold up. Barcelona."
+    },
+    {
+      "id": "gh-public-belentani7.github.io",
+      "title": "belentani7.github.io",
+      "file": "GITHUB_PUBLICO/belentani7.github.io.md",
+      "source": "GitHub público",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "Portada estática servida en belentani7.github.io: punto de entrada al universo Belentani y a su obra JUDAS."
+    },
+    {
+      "id": "gh-public-ctg-psicologia-next",
+      "title": "ctg-psicologia-next",
+      "file": "GITHUB_PUBLICO/ctg-psicologia-next.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "social",
+      "summary": "Web trilingüe (es/ca/en) del centro cTg Psicología de L'Hospitalet: Next.js 15 + React 19, catálogo de terapias, equipo y OCR en el navegador"
+    },
+    {
+      "id": "gh-public-cuidar-conecta-marcia",
+      "title": "cuidar-conecta-marcia",
+      "file": "GITHUB_PUBLICO/cuidar-conecta-marcia.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "social",
+      "summary": "Aplicación web full-stack del proyecto Cuidar Conecta: React con Vite, servidor Node, Drizzle y almacenamiento S3."
+    },
+    {
+      "id": "gh-public-el-raco-nuevo",
+      "title": "el-raco-nuevo",
+      "file": "GITHUB_PUBLICO/el-raco-nuevo.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "social",
+      "summary": "Web estática de El Racó (edición v2026): página única HTML lista para publicar"
+    },
+    {
+      "id": "gh-public-entrenador-jorge-bcn",
+      "title": "entrenador-jorge-bcn",
+      "file": "GITHUB_PUBLICO/entrenador-jorge-bcn.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "social",
+      "summary": "Entrenador personal en Barcelona: web de servicios, planes y contacto."
+    },
+    {
+      "id": "gh-public-fazluiz3d-ecosystem",
+      "title": "fazluiz3d-ecosystem",
+      "file": "GITHUB_PUBLICO/fazluiz3d-ecosystem.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "webgl3d",
+      "summary": "FAZLUIZ3D / ÁUREA 3D — ecosistema visual autónomo: piezas 3D, catálogo y utilidades, servido como HTML estático sin dependencias."
+    },
+    {
+      "id": "gh-public-github-profile-proof",
+      "title": "github-profile-proof",
+      "file": "GITHUB_PUBLICO/github-profile-proof.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "A falsification test for the claim of being the best GitHub profile: 9 profiles, 10 repos, 4 indices, real data."
+    },
+    {
+      "id": "gh-public-gpu-cost-optimizer",
+      "title": "gpu-cost-optimizer",
+      "file": "GITHUB_PUBLICO/gpu-cost-optimizer.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Optimize GPU compute costs in diffusion pipelines by up to 70%."
+    },
+    {
+      "id": "gh-public-hbo-noir-icons",
+      "title": "hbo-noir-icons",
+      "file": "GITHUB_PUBLICO/hbo-noir-icons.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "diseno",
+      "summary": "Pack de iconos noir inspirado en la estética HBO. Desplegado en Vercel."
+    },
+    {
+      "id": "gh-public-heyduck",
+      "title": "heyduck",
+      "file": "GITHUB_PUBLICO/heyduck.md",
+      "source": "GitHub público",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "HEYDUCK - hub web del universo DUCK: apps, musica y herramientas de produccion."
+    },
+    {
+      "id": "gh-public-ia-creativa-lab",
+      "title": "ia-creativa-lab",
+      "file": "GITHUB_PUBLICO/ia-creativa-lab.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "diseno",
+      "summary": "Repositorio unificado de 24 proyectos de IA creativa: FireLab, Fashion Stylist AI, iconos y orquestacion de contenido."
+    },
+    {
+      "id": "gh-public-kepler",
+      "title": "kepler",
+      "file": "GITHUB_PUBLICO/kepler.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "webgl3d",
+      "summary": "A galaxy of 200,000 particles in a single WebGL2 file. One draw call, no dependencies, measured at 60fps on an entry-level Intel GPU."
+    },
+    {
+      "id": "gh-public-keyrotor",
+      "title": "keyrotor",
+      "file": "GITHUB_PUBLICO/keyrotor.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "educativa",
+      "summary": "Key rotation utility (Python) - API key management tools."
+    },
+    {
+      "id": "gh-public-llm-vfx-orchestrator",
+      "title": "llm-vfx-orchestrator",
+      "file": "GITHUB_PUBLICO/llm-vfx-orchestrator.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "Autonomous VFX pipeline orchestration using LLMs connected to ComfyUI APIs."
+    },
+    {
+      "id": "gh-public-mentorai-windows",
+      "title": "mentorai-windows",
+      "file": "GITHUB_PUBLICO/mentorai-windows.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "educativa",
+      "summary": "MentorAI es un profesor local de informática para Windows 10/11. Ayuda a comprender informática básica, CMD, PowerShell, Python, Git, Docker, Android, Termux y seguridad digital mediante..."
+    },
+    {
+      "id": "gh-public-meta-skill",
+      "title": "meta-skill",
+      "file": "GITHUB_PUBLICO/meta-skill.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "diseno",
+      "summary": "Zero-token skill router for Claude Code and Qwen Code. Routes agent requests to the right skill without burning LLM tokens."
+    },
+    {
+      "id": "gh-public-michelle-relayze-web",
+      "title": "michelle-relayze-web",
+      "file": "GITHUB_PUBLICO/michelle-relayze-web.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "Web oficial de Michelle Relayze — portfolio y presencia artística"
+    },
+    {
+      "id": "gh-public-mimo_patch",
+      "title": "mimo_patch",
+      "file": "GITHUB_PUBLICO/mimo_patch.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Enrutador de Sistema 1 en un único archivo Python: decide si una acción es segura antes de llamar a un LLM caro."
+    },
+    {
+      "id": "gh-public-music-os-pedro-belentani",
+      "title": "music-os-pedro-belentani",
+      "file": "GITHUB_PUBLICO/music-os-pedro-belentani.md",
+      "source": "GitHub público",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "Music OS - sistema operativo musical conceptual de Pedro Belentani."
+    },
+    {
+      "id": "gh-public-nemotron-tools",
+      "title": "nemotron-tools",
+      "file": "GITHUB_PUBLICO/nemotron-tools.md",
+      "source": "GitHub público",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "Modular suite of 30 zero-dependency Python CLI tools, trilingual accessible web frontends, and Educational HTML Terminal (70 automated tests)."
+    },
+    {
+      "id": "gh-public-neural-git-tui",
+      "title": "neural-git-tui",
+      "file": "GITHUB_PUBLICO/neural-git-tui.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "TUI de visualizacion Git bio-inspirada: historial del repo como red neuronal (TypeScript + blessed)"
+    },
+    {
+      "id": "gh-public-nexus-os",
+      "title": "nexus-os",
+      "file": "GITHUB_PUBLICO/nexus-os.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Neon Glass Operating System. Browser-based OS shell with 38+ apps, cyberpunk aesthetics, zero dependencies."
+    },
+    {
+      "id": "gh-public-noiacore-site",
+      "title": "noiacore-site",
+      "file": "GITHUB_PUBLICO/noiacore-site.md",
+      "source": "GitHub público",
+      "group": "60 · API 2027-01-02",
+      "arch": "educativa",
+      "summary": "Artefacto publicado de NOIACORE.COM · LAB (generado por _tools/export.py; la fuente vive en el repositorio privado noiacore-lab)"
+    },
+    {
+      "id": "gh-public-nuvora",
+      "title": "nuvora",
+      "file": "GITHUB_PUBLICO/nuvora.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "NUVORA Barcelona — fullstack studio (paquete actualizado desde Drive, 2026-12-21)"
+    },
+    {
+      "id": "gh-public-omega-web",
+      "title": "omega-web",
+      "file": "GITHUB_PUBLICO/omega-web.md",
+      "source": "GitHub público",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "Mapa y punto de entrada del universo artístico de Belentani: nodos, identidad visual y enlace a cada pieza. HTML estático sobre GitHub Pages."
+    },
+    {
+      "id": "gh-public-omniagent",
+      "title": "omniagent",
+      "file": "GITHUB_PUBLICO/omniagent.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "One CLI to route AI tasks to the best model."
+    },
+    {
+      "id": "gh-public-open-manus",
+      "title": "open-manus",
+      "file": "GITHUB_PUBLICO/open-manus.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "OpenManus + Ollama en Windows 11, sin Docker y sin claves API."
+    },
+    {
+      "id": "gh-public-open-school",
+      "title": "open-school",
+      "file": "GITHUB_PUBLICO/open-school.md",
+      "source": "GitHub público",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "Institución educativa abierta: 5.639 páginas de lecciones y rutas."
+    },
+    {
+      "id": "gh-public-opendesign",
+      "title": "opendesign",
+      "file": "GITHUB_PUBLICO/opendesign.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "diseno",
+      "summary": "Recopilación abierta de sistemas de diseño y maquetas de referencia."
+    },
+    {
+      "id": "gh-public-premium-factory-api",
+      "title": "premium-factory-api",
+      "file": "GITHUB_PUBLICO/premium-factory-api.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Plantilla de servicio del ecosistema Belentani: HTML/CSS/JS estático con CI, CodeQL y Dependabot ya configurados."
+    },
+    {
+      "id": "gh-public-profile-lint",
+      "title": "profile-lint",
+      "file": "GITHUB_PUBLICO/profile-lint.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Check a GitHub profile README for dead links, missing alt text and unverifiable claims. Zero dependencies."
+    },
+    {
+      "id": "gh-public-qr-pro-enterprise",
+      "title": "qr-pro-enterprise",
+      "file": "GITHUB_PUBLICO/qr-pro-enterprise.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "comercio",
+      "summary": "QR Pro Enterprise: generador de códigos QR para Android con API, personalización y auditoría técnica"
+    },
+    {
+      "id": "gh-public-safe-exec",
+      "title": "safe-exec",
+      "file": "GITHUB_PUBLICO/safe-exec.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Prototipo de investigación: evalúa los bytes exactos de una CLI o un script antes de ejecutarlo, en vez de pedir confianza ciega. Python, sin dependencias."
+    },
+    {
+      "id": "gh-public-skills-registry",
+      "title": "skills-registry",
+      "file": "GITHUB_PUBLICO/skills-registry.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Global CLI agent skill distribution system — discover, install, manage skills for Qwen Code, Claude Code, Cline, OpenCode"
+    },
+    {
+      "id": "gh-public-tender-words-connect",
+      "title": "tender-words-connect",
+      "file": "GITHUB_PUBLICO/tender-words-connect.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "social",
+      "summary": "Mapa de comprension y herramientas sobre TLP, vinculos y gestion emocional."
+    },
+    {
+      "id": "gh-public-terratrack-isr",
+      "title": "terratrack-isr",
+      "file": "GITHUB_PUBLICO/terratrack-isr.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "TerraTrack ISR: plataforma de seguimiento táctico (ISR) en vanilla JS/Canvas, 100% autocontenida sin backend"
+    },
+    {
+      "id": "gh-public-trama-trans-bcn",
+      "title": "trama-trans-bcn",
+      "file": "GITHUB_PUBLICO/trama-trans-bcn.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "social",
+      "summary": "One-page pública con traducciones CA/PT/EN para encontrar apoyo oficial a personas trans en Barcelona: directorio filtrable, salida rápida y metodología."
+    },
+    {
+      "id": "gh-public-vibe-engine",
+      "title": "vibe-engine",
+      "file": "GITHUB_PUBLICO/vibe-engine.md",
+      "source": "GitHub público",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "webgl3d",
+      "summary": "Vibe Engine - procedural WebGL2 galaxy with GLSL shaders, 432 Hz reactive audio and adaptive GPU quality. Live demo on GitHub Pages."
+    },
+    {
+      "id": "gh-public-vibe-termux-p30pro",
+      "title": "vibe-termux-p30pro",
+      "file": "GITHUB_PUBLICO/vibe-termux-p30pro.md",
+      "source": "GitHub público",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "AI-assisted development environment for Huawei P30 Pro using Android Termux and Ubuntu proot, with CLI coding agents."
+    },
+    {
+      "id": "gh-public-xp",
+      "title": "xp",
+      "file": "GITHUB_PUBLICO/xp.md",
+      "source": "GitHub público",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "XP — experience points tracker and gamified productivity system"
+    },
+    {
+      "id": "gh-public-zion",
+      "title": "zion",
+      "file": "GITHUB_PUBLICO/zion.md",
+      "source": "GitHub público",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "Zion: Protocolo Omega, galaxia 3D Three.js y planeta bioeléctrico a 432 Hz."
+    },
+    {
+      "id": "gh-private-bluesail-costa-brava",
+      "title": "bluesail-costa-brava",
+      "file": "FLOTA_PRIVADA/bluesail-costa-brava.md",
+      "source": "GitHub privado",
+      "group": "01 COMERCIAL Catamaran",
+      "arch": "comercio",
+      "summary": "BlueSails Fleet — web de alquiler de veleros en la Costa Brava."
+    },
+    {
+      "id": "gh-private-bluesail3d",
+      "title": "bluesail3d",
+      "file": "FLOTA_PRIVADA/bluesail3d.md",
+      "source": "GitHub privado",
+      "group": "01 COMERCIAL Catamaran",
+      "arch": "webgl3d",
+      "summary": "Blue Sail Costa Brava: catamaran booking PWA and phone view"
+    },
+    {
+      "id": "gh-private-bluesail3d-studio",
+      "title": "bluesail3d-studio",
+      "file": "FLOTA_PRIVADA/bluesail3d-studio.md",
+      "source": "GitHub privado",
+      "group": "01 COMERCIAL Catamaran",
+      "arch": "webgl3d",
+      "summary": "BlueSail 3D Studio — estudio 3D del catálogo náutico BlueSails."
+    },
+    {
+      "id": "gh-private-bluesails-phone",
+      "title": "bluesails-phone",
+      "file": "FLOTA_PRIVADA/bluesails-phone.md",
+      "source": "GitHub privado",
+      "group": "01 COMERCIAL Catamaran",
+      "arch": "comercio",
+      "summary": "BlueSails Fleet OS — lanzador móvil de las webs y repositorios de la flota BlueSails / Costa Brava."
+    },
+    {
+      "id": "gh-private-catamaran-costa-brava",
+      "title": "catamaran-costa-brava",
+      "file": "FLOTA_PRIVADA/catamaran-costa-brava.md",
+      "source": "GitHub privado",
+      "group": "01 COMERCIAL Catamaran",
+      "arch": "comercio",
+      "summary": "Catamaran Costa Brava — charter de catamaranes dentro de la flota BlueSails."
+    },
+    {
+      "id": "gh-private-costa-brava-icons",
+      "title": "costa-brava-icons",
+      "file": "FLOTA_PRIVADA/costa-brava-icons.md",
+      "source": "GitHub privado",
+      "group": "01 COMERCIAL Catamaran",
+      "arch": "comercio",
+      "summary": "Costa Brava Icons — sistema unificado de iconos para la flota BlueSails."
+    },
+    {
+      "id": "gh-private-costa-brava-refit",
+      "title": "costa-brava-refit",
+      "file": "FLOTA_PRIVADA/costa-brava-refit.md",
+      "source": "GitHub privado",
+      "group": "01 COMERCIAL Catamaran",
+      "arch": "comercio",
+      "summary": "Costa Brava Sailing & Despedidas — dos candidatas comerciales independientes para Lloret de Mar."
+    },
+    {
+      "id": "gh-private-despedidas-costa-brava",
+      "title": "despedidas-costa-brava",
+      "file": "FLOTA_PRIVADA/despedidas-costa-brava.md",
+      "source": "GitHub privado",
+      "group": "01 COMERCIAL Catamaran",
+      "arch": "comercio",
+      "summary": "Despedidas Costa Brava — experiencias de despedida en velero dentro de la flota BlueSails."
+    },
+    {
+      "id": "gh-private-Belentani-Campus-Escritorio-7",
+      "title": "Belentani-Campus-Escritorio-7",
+      "file": "FLOTA_PRIVADA/Belentani-Campus-Escritorio-7.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-WILLIAMSCHOOL",
+      "title": "WILLIAMSCHOOL",
+      "file": "FLOTA_PRIVADA/WILLIAMSCHOOL.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "WILLIAMSCHOOL - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-aula",
+      "title": "aula",
+      "file": "FLOTA_PRIVADA/aula.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-datos-abiertos",
+      "title": "belentani-datos-abiertos",
+      "file": "FLOTA_PRIVADA/belentani-datos-abiertos.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "belentani-datos-abiertos - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-educacion-abierta",
+      "title": "belentani-educacion-abierta",
+      "file": "FLOTA_PRIVADA/belentani-educacion-abierta.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "social",
+      "summary": "Educacion Abierta | ManosAbiertas, UX Academy and learning paths"
+    },
+    {
+      "id": "gh-private-belentani-school-unificado",
+      "title": "belentani-school-unificado",
+      "file": "FLOTA_PRIVADA/belentani-school-unificado.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "Plataforma educativa unificada de Belentani: cursos y recursos en abierto."
+    },
+    {
+      "id": "gh-private-dict-academic-platform",
+      "title": "dict-academic-platform",
+      "file": "FLOTA_PRIVADA/dict-academic-platform.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "dict-academic-platform - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-lingua-aberta",
+      "title": "lingua-aberta",
+      "file": "FLOTA_PRIVADA/lingua-aberta.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "Aprendizaje de portugués brasileño y lenguas: 205 módulos en React estático."
+    },
+    {
+      "id": "gh-private-lingua-aberta-empresa",
+      "title": "lingua-aberta-empresa",
+      "file": "FLOTA_PRIVADA/lingua-aberta-empresa.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "lingua-aberta-empresa - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-linguaforge",
+      "title": "linguaforge",
+      "file": "FLOTA_PRIVADA/linguaforge.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "linguaforge - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-linguaforge-v2",
+      "title": "linguaforge-v2",
+      "file": "FLOTA_PRIVADA/linguaforge-v2.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "Recovered project source from Google Drive"
+    },
+    {
+      "id": "gh-private-manos-abiertas-docs",
+      "title": "manos-abiertas-docs",
+      "file": "FLOTA_PRIVADA/manos-abiertas-docs.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "social",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-manos_abiertas_course_modules",
+      "title": "manos_abiertas_course_modules",
+      "file": "FLOTA_PRIVADA/manos_abiertas_course_modules.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "social",
+      "summary": "manos_abiertas_course_modules - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-manosabiertas-optimizacion-2",
+      "title": "manosabiertas-optimizacion-2",
+      "file": "FLOTA_PRIVADA/manosabiertas-optimizacion-2.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "social",
+      "summary": "manosabiertas-optimizacion-2 - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-secure-t",
+      "title": "secure-t",
+      "file": "FLOTA_PRIVADA/secure-t.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "educativa",
+      "summary": "Campus abierto de ciberseguridad, IA responsable y gobernanza: formación sin matrícula, con laboratorios y tests automat"
+    },
+    {
+      "id": "gh-private-secure-t-enterprise",
+      "title": "secure-t-enterprise",
+      "file": "FLOTA_PRIVADA/secure-t-enterprise.md",
+      "source": "GitHub privado",
+      "group": "02 EDUCATIVA",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-BELENTANI-ENGINEERING",
+      "title": "BELENTANI-ENGINEERING",
+      "file": "FLOTA_PRIVADA/BELENTANI-ENGINEERING.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "BELENTANI-ENGINEERING: Complete Omega Infrastructure - 120 skills, Engineering Harness, Agent Adapters, Policies"
+    },
+    {
+      "id": "gh-private-CODEX-OMEGA-SKILL",
+      "title": "CODEX-OMEGA-SKILL",
+      "file": "FLOTA_PRIVADA/CODEX-OMEGA-SKILL.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "CODEX-OMEGA-SKILL - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-DUCK-ZION-GITHUB",
+      "title": "DUCK-ZION-GITHUB",
+      "file": "FLOTA_PRIVADA/DUCK-ZION-GITHUB.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "DUCK-ZION-GITHUB - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-DUCK-ZION-PREMIUM",
+      "title": "DUCK-ZION-PREMIUM",
+      "file": "FLOTA_PRIVADA/DUCK-ZION-PREMIUM.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "DUCK-ZION-PREMIUM - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-Duck-Omega",
+      "title": "Duck-Omega",
+      "file": "FLOTA_PRIVADA/Duck-Omega.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "Duck-Omega - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-ZionCity",
+      "title": "ZionCity",
+      "file": "FLOTA_PRIVADA/ZionCity.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "Citt number 7 of Zion"
+    },
+    {
+      "id": "gh-private-belentani-Omega",
+      "title": "belentani-Omega",
+      "file": "FLOTA_PRIVADA/belentani-Omega.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "belentani-Omega - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-artista-unified",
+      "title": "belentani-artista-unified",
+      "file": "FLOTA_PRIVADA/belentani-artista-unified.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "Hub unificado del artista Belentani: música, universo Judas y herramientas creativas."
+    },
+    {
+      "id": "gh-private-belentani-judas-era-omega",
+      "title": "belentani-judas-era-omega",
+      "file": "FLOTA_PRIVADA/belentani-judas-era-omega.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "Experiencia web del canon Judas Era × OMEGA."
+    },
+    {
+      "id": "gh-private-belentani-judas-escape-mobile",
+      "title": "belentani-judas-escape-mobile",
+      "file": "FLOTA_PRIVADA/belentani-judas-escape-mobile.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "belentani-judas-escape-mobile - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-judas-evolved",
+      "title": "belentani-judas-evolved",
+      "file": "FLOTA_PRIVADA/belentani-judas-evolved.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "belentani-judas-evolved - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-judas-experience",
+      "title": "belentani-judas-experience",
+      "file": "FLOTA_PRIVADA/belentani-judas-experience.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "The Judas Experience: galaxias procedurales y narrativa por actos."
+    },
+    {
+      "id": "gh-private-belentani-judas-monograph",
+      "title": "belentani-judas-monograph",
+      "file": "FLOTA_PRIVADA/belentani-judas-monograph.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "Archivo editorial y monográfico del canon Judas Era."
+    },
+    {
+      "id": "gh-private-belentani-omega-java-backend",
+      "title": "belentani-omega-java-backend",
+      "file": "FLOTA_PRIVADA/belentani-omega-java-backend.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "Backend Java del universo OMEGA Belentani."
+    },
+    {
+      "id": "gh-private-belentani-omega-showcase",
+      "title": "belentani-omega-showcase",
+      "file": "FLOTA_PRIVADA/belentani-omega-showcase.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "belentani-omega-showcase - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-omega-singularity-v50",
+      "title": "belentani-omega-singularity-v50",
+      "file": "FLOTA_PRIVADA/belentani-omega-singularity-v50.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-omega-ultra",
+      "title": "belentani-omega-ultra",
+      "file": "FLOTA_PRIVADA/belentani-omega-ultra.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "Universo OMEGA Belentani: Living Universe y canon artístico."
+    },
+    {
+      "id": "gh-private-belentani-omega-webgl",
+      "title": "belentani-omega-webgl",
+      "file": "FLOTA_PRIVADA/belentani-omega-webgl.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": ""
+    },
+    {
+      "id": "gh-private-belentani-the-judas-experience",
+      "title": "belentani-the-judas-experience",
+      "file": "FLOTA_PRIVADA/belentani-the-judas-experience.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "belentani-the-judas-experience - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-visual-engine-judas",
+      "title": "belentani-visual-engine-judas",
+      "file": "FLOTA_PRIVADA/belentani-visual-engine-judas.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "Motor visual del universo Judas (referencia)."
+    },
+    {
+      "id": "gh-private-belentani_omega-belentani7",
+      "title": "belentani_omega-belentani7",
+      "file": "FLOTA_PRIVADA/belentani_omega-belentani7.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "belentani_omega-belentani7 - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani_omega-live",
+      "title": "belentani_omega-live",
+      "file": "FLOTA_PRIVADA/belentani_omega-live.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "belentani_omega-live - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-zion-apex-public",
+      "title": "duck-zion-apex-public",
+      "file": "FLOTA_PRIVADA/duck-zion-apex-public.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "duck-zion-apex-public - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-zion-studio",
+      "title": "duck-zion-studio",
+      "file": "FLOTA_PRIVADA/duck-zion-studio.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "duck-zion-studio - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-zion-studio-os",
+      "title": "duck-zion-studio-os",
+      "file": "FLOTA_PRIVADA/duck-zion-studio-os.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "duck-zion-studio-os - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-judas-access",
+      "title": "judas-access",
+      "file": "FLOTA_PRIVADA/judas-access.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "judas-access - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-judas-evolved",
+      "title": "judas-evolved",
+      "file": "FLOTA_PRIVADA/judas-evolved.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "judas-evolved - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-judas-experience-web",
+      "title": "judas-experience-web",
+      "file": "FLOTA_PRIVADA/judas-experience-web.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "judas-experience-web - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-noiacore-art-lab",
+      "title": "noiacore-art-lab",
+      "file": "FLOTA_PRIVADA/noiacore-art-lab.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "Recovered project source from Google Drive"
+    },
+    {
+      "id": "gh-private-noiacore-lab-audited",
+      "title": "noiacore-lab-audited",
+      "file": "FLOTA_PRIVADA/noiacore-lab-audited.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "servicio",
+      "summary": "noiacore-lab-audited - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-noiacore-lab-consciousness",
+      "title": "noiacore-lab-consciousness",
+      "file": "FLOTA_PRIVADA/noiacore-lab-consciousness.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "Experimento del laboratorio NOIACORE sobre conciencia y máquina."
+    },
+    {
+      "id": "gh-private-noiacore-labs",
+      "title": "noiacore-labs",
+      "file": "FLOTA_PRIVADA/noiacore-labs.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "noiacore-labs - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-noiacore-model-guard",
+      "title": "noiacore-model-guard",
+      "file": "FLOTA_PRIVADA/noiacore-model-guard.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "NoiaCore Model Guard is a full-stack control plane for evaluating model inputs and outputs before they become production"
+    },
+    {
+      "id": "gh-private-noiacore-private",
+      "title": "noiacore-private",
+      "file": "FLOTA_PRIVADA/noiacore-private.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "Ecosistema NOIACORE unificado: LIOS V5 Event Horizon, AION, Nexus, System One, BRAIN. 28 repos aplanados en legacy/."
+    },
+    {
+      "id": "gh-private-noiacore-registry",
+      "title": "noiacore-registry",
+      "file": "FLOTA_PRIVADA/noiacore-registry.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "servicio",
+      "summary": "Recovered project source from Google Drive"
+    },
+    {
+      "id": "gh-private-omega-max-duck",
+      "title": "omega-max-duck",
+      "file": "FLOTA_PRIVADA/omega-max-duck.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "webgl3d",
+      "summary": "omega-max-duck - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-the-judas-experience",
+      "title": "the-judas-experience",
+      "file": "FLOTA_PRIVADA/the-judas-experience.md",
+      "source": "GitHub privado",
+      "group": "03 JUDAS OMEGA NOIACORE",
+      "arch": "musica",
+      "summary": "Official BELENTANI Judas Era entry point; no private source code"
+    },
+    {
+      "id": "gh-private-belentani-java-lab",
+      "title": "belentani-java-lab",
+      "file": "FLOTA_PRIVADA/belentani-java-lab.md",
+      "source": "GitHub privado",
+      "group": "04 JAVA",
+      "arch": "ai_platform",
+      "summary": "Java 21 task management lab: sealed types, records, virtual threads, concurrent repositories and JUnit tests."
+    },
+    {
+      "id": "gh-private-belentani-java-lite",
+      "title": "belentani-java-lite",
+      "file": "FLOTA_PRIVADA/belentani-java-lite.md",
+      "source": "GitHub privado",
+      "group": "04 JAVA",
+      "arch": "ai_platform",
+      "summary": "Backend Java ligero del ecosistema Belentani."
+    },
+    {
+      "id": "gh-private-belentani-java-platform",
+      "title": "belentani-java-platform",
+      "file": "FLOTA_PRIVADA/belentani-java-platform.md",
+      "source": "GitHub privado",
+      "group": "04 JAVA",
+      "arch": "ai_platform",
+      "summary": "Java 21 + Spring Boot 3 backend: JPA catalog, security and CORS configuration, Actuator health, Docker build. Read-only "
+    },
+    {
+      "id": "gh-private-11-PORTAL-CLIENTES-audited",
+      "title": "11-PORTAL-CLIENTES-audited",
+      "file": "FLOTA_PRIVADA/11-PORTAL-CLIENTES-audited.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "webgl3d",
+      "summary": "11-PORTAL-CLIENTES-audited - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-20-demos",
+      "title": "20-demos",
+      "file": "FLOTA_PRIVADA/20-demos.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "20-demos - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-Belentanislide",
+      "title": "Belentanislide",
+      "file": "FLOTA_PRIVADA/Belentanislide.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "App AI Studio (Gemini) con pack abierto de datos de modelos LLM (OpenRouter) y scripts de análisis — sin claves API."
+    },
+    {
+      "id": "gh-private-ChatGPT-2-dev",
+      "title": "ChatGPT-2-dev",
+      "file": "FLOTA_PRIVADA/ChatGPT-2-dev.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-Crear-un-Prompt-para-Rellenar-Vac-os-en-el-Plan",
+      "title": "Crear-un-Prompt-para-Rellenar-Vac-os-en-el-Plan",
+      "file": "FLOTA_PRIVADA/Crear-un-Prompt-para-Rellenar-Vac-os-en-el-Plan.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Crear-un-Prompt-para-Rellenar-Vac-os-en-el-Plan - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-DEV-TOOLKIT",
+      "title": "DEV-TOOLKIT",
+      "file": "FLOTA_PRIVADA/DEV-TOOLKIT.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "DEV-TOOLKIT - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-DUCK-A-GEMA-1-LAB",
+      "title": "DUCK-A-GEMA-1-LAB",
+      "file": "FLOTA_PRIVADA/DUCK-A-GEMA-1-LAB.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "musica",
+      "summary": "DUCK-A-GEMA-1-LAB - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-LEGACY-REVENUE-OS-2026",
+      "title": "LEGACY-REVENUE-OS-2026",
+      "file": "FLOTA_PRIVADA/LEGACY-REVENUE-OS-2026.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "LEGACY-REVENUE-OS-2026 - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-NEUROMARKETING-BRANDING-CIENTIFICO",
+      "title": "NEUROMARKETING-BRANDING-CIENTIFICO",
+      "file": "FLOTA_PRIVADA/NEUROMARKETING-BRANDING-CIENTIFICO.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "diseno",
+      "summary": "Investigacion sobre neuromarketing y branding cientifico: 12 capitulos, 45+ estudios citados y el framework NEUROBRAND."
+    },
+    {
+      "id": "gh-private-Oculus-Tv",
+      "title": "Oculus-Tv",
+      "file": "FLOTA_PRIVADA/Oculus-Tv.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-PRIVATE-VOICE-LAB-2026-08-08",
+      "title": "PRIVATE-VOICE-LAB-2026-08-08",
+      "file": "FLOTA_PRIVADA/PRIVATE-VOICE-LAB-2026-08-08.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Laboratorio privado de produccion de voz: acapelas, referencias, mezclas y manifiestos con consentimiento."
+    },
+    {
+      "id": "gh-private-RESTAURANTE-CHINO-AGENTE",
+      "title": "RESTAURANTE-CHINO-AGENTE",
+      "file": "FLOTA_PRIVADA/RESTAURANTE-CHINO-AGENTE.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-agent-control-plane",
+      "title": "agent-control-plane",
+      "file": "FLOTA_PRIVADA/agent-control-plane.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Plano de control de agentes del ecosistema Belentani."
+    },
+    {
+      "id": "gh-private-agent-mcp-hub",
+      "title": "agent-mcp-hub",
+      "file": "FLOTA_PRIVADA/agent-mcp-hub.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": ""
+    },
+    {
+      "id": "gh-private-agent-operations",
+      "title": "agent-operations",
+      "file": "FLOTA_PRIVADA/agent-operations.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-agent-orchestration-machine",
+      "title": "agent-orchestration-machine",
+      "file": "FLOTA_PRIVADA/agent-orchestration-machine.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "agent-orchestration-machine - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-agent-orchestration-machine-engine",
+      "title": "agent-orchestration-machine-engine",
+      "file": "FLOTA_PRIVADA/agent-orchestration-machine-engine.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-agent-skills",
+      "title": "agent-skills",
+      "file": "FLOTA_PRIVADA/agent-skills.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Colección de 311 skills para agentes CLI (Claude Code, OpenCode, Codex, Cline, Qwen, Gemini, ZCode). PT>ES>EN>CA."
+    },
+    {
+      "id": "gh-private-agentbox",
+      "title": "agentbox",
+      "file": "FLOTA_PRIVADA/agentbox.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Disposable cloud sandboxes for AI agents. Spin up isolated VMs for Claude, Aider, Codex, Qwen. $4/month, Terraform-power"
+    },
+    {
+      "id": "gh-private-agentguard",
+      "title": "agentguard",
+      "file": "FLOTA_PRIVADA/agentguard.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "The firewall for your AI budget. Monitor spending, enforce limits, auto-pause agents, route overflow to cheaper models. "
+    },
+    {
+      "id": "gh-private-agy-cli",
+      "title": "agy-cli",
+      "file": "FLOTA_PRIVADA/agy-cli.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "CLI en Node para tareas de código con la API de Gemini (agy): setup multiplataforma, guías de uso y configuración por en"
+    },
+    {
+      "id": "gh-private-ai-coding-workspace",
+      "title": "ai-coding-workspace",
+      "file": "FLOTA_PRIVADA/ai-coding-workspace.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Workspace unificado de configuración para asistentes de código IA (aider, continue, cursor, zcode): reglas, agentes y gu"
+    },
+    {
+      "id": "gh-private-ai-fashion-app-server",
+      "title": "ai-fashion-app-server",
+      "file": "FLOTA_PRIVADA/ai-fashion-app-server.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-ai-gateway-lab",
+      "title": "ai-gateway-lab",
+      "file": "FLOTA_PRIVADA/ai-gateway-lab.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-aion",
+      "title": "aion",
+      "file": "FLOTA_PRIVADA/aion.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-aion-unified",
+      "title": "aion-unified",
+      "file": "FLOTA_PRIVADA/aion-unified.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "AION Unified — plataforma SaaS enterprise de gestión de fuerza laboral (turnos, compliance, nóminas, IA)"
+    },
+    {
+      "id": "gh-private-all-ai-models-one-web",
+      "title": "all-ai-models-one-web",
+      "file": "FLOTA_PRIVADA/all-ai-models-one-web.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-azul-forge",
+      "title": "azul-forge",
+      "file": "FLOTA_PRIVADA/azul-forge.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "azul-forge - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-backend_aportaciones_software02",
+      "title": "backend_aportaciones_software02",
+      "file": "FLOTA_PRIVADA/backend_aportaciones_software02.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-backend_aportaciones_software03",
+      "title": "backend_aportaciones_software03",
+      "file": "FLOTA_PRIVADA/backend_aportaciones_software03.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-belentani-01_proyectos",
+      "title": "belentani-01_proyectos",
+      "file": "FLOTA_PRIVADA/belentani-01_proyectos.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "belentani-01_proyectos - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-auditoria-segura",
+      "title": "belentani-auditoria-segura",
+      "file": "FLOTA_PRIVADA/belentani-auditoria-segura.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-barcelona",
+      "title": "belentani-barcelona",
+      "file": "FLOTA_PRIVADA/belentani-barcelona.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-bosque-de-cristal",
+      "title": "belentani-bosque-de-cristal",
+      "file": "FLOTA_PRIVADA/belentani-bosque-de-cristal.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "webgl3d",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-candidaturas-premium",
+      "title": "belentani-candidaturas-premium",
+      "file": "FLOTA_PRIVADA/belentani-candidaturas-premium.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-conscious-machine",
+      "title": "belentani-conscious-machine",
+      "file": "FLOTA_PRIVADA/belentani-conscious-machine.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Archivo vivo de diseño, sistemas y pensamiento: SPA con React 19 y Vite 7, shell oscuro fijo y telemetría tipográfica."
+    },
+    {
+      "id": "gh-private-belentani-core",
+      "title": "belentani-core",
+      "file": "FLOTA_PRIVADA/belentani-core.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "belentani-core - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-design-system",
+      "title": "belentani-design-system",
+      "file": "FLOTA_PRIVADA/belentani-design-system.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "diseno",
+      "summary": "Belentani Design System: glass thick red-neon, glitch machine, coding rain. CSS+JS drop-in para todo el ecosistema."
+    },
+    {
+      "id": "gh-private-belentani-docs",
+      "title": "belentani-docs",
+      "file": "FLOTA_PRIVADA/belentani-docs.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "webgl3d",
+      "summary": "Unified Starlight documentation portal for the Belentani ecosystem — all projects, APIs, guides, and design system"
+    },
+    {
+      "id": "gh-private-belentani-ecosystem-control",
+      "title": "belentani-ecosystem-control",
+      "file": "FLOTA_PRIVADA/belentani-ecosystem-control.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "marca",
+      "summary": "Puerta única y privada a herramientas, módulos, skills, instaladores y laboratorios de belentani7, con catálogo de aport"
+    },
+    {
+      "id": "gh-private-belentani-galaxy",
+      "title": "belentani-galaxy",
+      "file": "FLOTA_PRIVADA/belentani-galaxy.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "webgl3d",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-genesis-toolkit",
+      "title": "belentani-genesis-toolkit",
+      "file": "FLOTA_PRIVADA/belentani-genesis-toolkit.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-hypergl",
+      "title": "belentani-hypergl",
+      "file": "FLOTA_PRIVADA/belentani-hypergl.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-mcp-servers",
+      "title": "belentani-mcp-servers",
+      "file": "FLOTA_PRIVADA/belentani-mcp-servers.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "diseno",
+      "summary": "MCP (Model Context Protocol) servers for the Belentani ecosystem — audit, deploy, data, design-system tools"
+    },
+    {
+      "id": "gh-private-belentani-mcp-servers-deploy",
+      "title": "belentani-mcp-servers-deploy",
+      "file": "FLOTA_PRIVADA/belentani-mcp-servers-deploy.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-mundo",
+      "title": "belentani-mundo",
+      "file": "FLOTA_PRIVADA/belentani-mundo.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-os",
+      "title": "belentani-os",
+      "file": "FLOTA_PRIVADA/belentani-os.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "marca",
+      "summary": "Sistema local de control para inventariar, ordenar y consolidar los proyectos de belentani7."
+    },
+    {
+      "id": "gh-private-belentani-os-unified",
+      "title": "belentani-os-unified",
+      "file": "FLOTA_PRIVADA/belentani-os-unified.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-platform",
+      "title": "belentani-platform",
+      "file": "FLOTA_PRIVADA/belentani-platform.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Prototipo de escritorio para Windows. Registra ideas de investigación por temas, formula hipótesis y ejecuta solo simula"
+    },
+    {
+      "id": "gh-private-belentani-repository-knowledge",
+      "title": "belentani-repository-knowledge",
+      "file": "FLOTA_PRIVADA/belentani-repository-knowledge.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Private repository atlas and reusable agent skills"
+    },
+    {
+      "id": "gh-private-belentani-sovereign-core",
+      "title": "belentani-sovereign-core",
+      "file": "FLOTA_PRIVADA/belentani-sovereign-core.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "belentani-sovereign-core - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-studio",
+      "title": "belentani-studio",
+      "file": "FLOTA_PRIVADA/belentani-studio.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Estudio creativo de composición y producción Belentani."
+    },
+    {
+      "id": "gh-private-belentani-studio-motion",
+      "title": "belentani-studio-motion",
+      "file": "FLOTA_PRIVADA/belentani-studio-motion.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "diseno",
+      "summary": "Plataforma de componentes cinéticos para explorar motion design, ajustar parámetros en tiempo real y copiar bases técnic"
+    },
+    {
+      "id": "gh-private-belentani-unified",
+      "title": "belentani-unified",
+      "file": "FLOTA_PRIVADA/belentani-unified.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "marca",
+      "summary": "BELENTANI unified repository: canonical belentani.es Next.js app + lossless archive of all 81 recovered branches + docs"
+    },
+    {
+      "id": "gh-private-belentani-universe-v2",
+      "title": "belentani-universe-v2",
+      "file": "FLOTA_PRIVADA/belentani-universe-v2.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-video-forge",
+      "title": "belentani-video-forge",
+      "file": "FLOTA_PRIVADA/belentani-video-forge.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "belentani-video-forge - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-video-lab",
+      "title": "belentani-video-lab",
+      "file": "FLOTA_PRIVADA/belentani-video-lab.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "belentani-video-lab - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-webgl-platform",
+      "title": "belentani-webgl-platform",
+      "file": "FLOTA_PRIVADA/belentani-webgl-platform.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "webgl3d",
+      "summary": ""
+    },
+    {
+      "id": "gh-private-belentani-webs-historicas",
+      "title": "belentani-webs-historicas",
+      "file": "FLOTA_PRIVADA/belentani-webs-historicas.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "web-legacy - proyectos web historicos unificados"
+    },
+    {
+      "id": "gh-private-belentani.new",
+      "title": "belentani.new",
+      "file": "FLOTA_PRIVADA/belentani.new.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Consola comercial y técnica para presentar servicios de arquitectura IA, AgentGuard, MetaSkill y activos profesionales r"
+    },
+    {
+      "id": "gh-private-bpmtoms",
+      "title": "bpmtoms",
+      "file": "FLOTA_PRIVADA/bpmtoms.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "bpmtoms — proyecto del ecosistema Belentani (categoría: varios)."
+    },
+    {
+      "id": "gh-private-caveman-skill",
+      "title": "caveman-skill",
+      "file": "FLOTA_PRIVADA/caveman-skill.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "caveman-skill - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-cha",
+      "title": "cha",
+      "file": "FLOTA_PRIVADA/cha.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-claude-skills",
+      "title": "claude-skills",
+      "file": "FLOTA_PRIVADA/claude-skills.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "claude-skills - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-cli-that-thing",
+      "title": "cli-that-thing",
+      "file": "FLOTA_PRIVADA/cli-that-thing.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Unified CLI Launcher for Windows — Unifica todos tus CLIs de coding en un solo comando."
+    },
+    {
+      "id": "gh-private-code-atlas",
+      "title": "code-atlas",
+      "file": "FLOTA_PRIVADA/code-atlas.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-codigo-pdf-sepe",
+      "title": "codigo-pdf-sepe",
+      "file": "FLOTA_PRIVADA/codigo-pdf-sepe.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-contexto-repos",
+      "title": "contexto-repos",
+      "file": "FLOTA_PRIVADA/contexto-repos.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "contexto-repos - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-deepseek-fix-verify",
+      "title": "deepseek-fix-verify",
+      "file": "FLOTA_PRIVADA/deepseek-fix-verify.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-duck-belentani-os",
+      "title": "duck-belentani-os",
+      "file": "FLOTA_PRIVADA/duck-belentani-os.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "musica",
+      "summary": "duck-belentani-os - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-ecosystem",
+      "title": "duck-ecosystem",
+      "file": "FLOTA_PRIVADA/duck-ecosystem.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "musica",
+      "summary": "duck-ecosystem - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-ecosystem-inspect",
+      "title": "duck-ecosystem-inspect",
+      "file": "FLOTA_PRIVADA/duck-ecosystem-inspect.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "musica",
+      "summary": "duck-ecosystem-inspect - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-ecosystem-v2",
+      "title": "duck-ecosystem-v2",
+      "file": "FLOTA_PRIVADA/duck-ecosystem-v2.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "musica",
+      "summary": "Recovered project source from Google Drive"
+    },
+    {
+      "id": "gh-private-duck-lab",
+      "title": "duck-lab",
+      "file": "FLOTA_PRIVADA/duck-lab.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "musica",
+      "summary": "duck-lab - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-studio-os-protected",
+      "title": "duck-studio-os-protected",
+      "file": "FLOTA_PRIVADA/duck-studio-os-protected.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "musica",
+      "summary": "duck-studio-os-protected - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-web",
+      "title": "duck-web",
+      "file": "FLOTA_PRIVADA/duck-web.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "musica",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-edu-open-data",
+      "title": "edu-open-data",
+      "file": "FLOTA_PRIVADA/edu-open-data.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "webgl3d",
+      "summary": "Motor de enriquecimiento con datos abiertos para portales educativos."
+    },
+    {
+      "id": "gh-private-el-coste-de-descifrar",
+      "title": "el-coste-de-descifrar",
+      "file": "FLOTA_PRIVADA/el-coste-de-descifrar.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "El coste de descifrar - ensayo largo sobre cognicion y sistemas."
+    },
+    {
+      "id": "gh-private-elracodepatricia-backend",
+      "title": "elracodepatricia-backend",
+      "file": "FLOTA_PRIVADA/elracodepatricia-backend.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "elracodepatricia-backend — proyecto del ecosistema Belentani (categoría: negocio)."
+    },
+    {
+      "id": "gh-private-erosbot-whatsapp",
+      "title": "erosbot-whatsapp",
+      "file": "FLOTA_PRIVADA/erosbot-whatsapp.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Bot de WhatsApp con investigación lingüística propia: atención automatizada y análisis del lenguaje."
+    },
+    {
+      "id": "gh-private-forge10",
+      "title": "forge10",
+      "file": "FLOTA_PRIVADA/forge10.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "forge10 - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-genesis-studio",
+      "title": "genesis-studio",
+      "file": "FLOTA_PRIVADA/genesis-studio.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-git-autoheal",
+      "title": "git-autoheal",
+      "file": "FLOTA_PRIVADA/git-autoheal.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "git-autoheal — proyecto del ecosistema Belentani (categoría: herramientas)."
+    },
+    {
+      "id": "gh-private-github-ai-terminal",
+      "title": "github-ai-terminal",
+      "file": "FLOTA_PRIVADA/github-ai-terminal.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Terminal de IA en el navegador: cliente y servidor TypeScript sobre Drizzle."
+    },
+    {
+      "id": "gh-private-github-audit-system",
+      "title": "github-audit-system",
+      "file": "FLOTA_PRIVADA/github-audit-system.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-lumena",
+      "title": "lumena",
+      "file": "FLOTA_PRIVADA/lumena.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Estudio creativo local en español para generar composiciones visuales procedurales, cargar imágenes y aplicar herramient"
+    },
+    {
+      "id": "gh-private-mimo-cli-auditoria",
+      "title": "mimo-cli-auditoria",
+      "file": "FLOTA_PRIVADA/mimo-cli-auditoria.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "mimo-cli-auditoria - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-mimocode-skills",
+      "title": "mimocode-skills",
+      "file": "FLOTA_PRIVADA/mimocode-skills.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "mimocode-skills - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-natalia-marinho-portal",
+      "title": "natalia-marinho-portal",
+      "file": "FLOTA_PRIVADA/natalia-marinho-portal.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "webgl3d",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-natalia-marinho-portal-v3",
+      "title": "natalia-marinho-portal-v3",
+      "file": "FLOTA_PRIVADA/natalia-marinho-portal-v3.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "webgl3d",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-nemocore",
+      "title": "nemocore",
+      "file": "FLOTA_PRIVADA/nemocore.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-nexus-chat",
+      "title": "nexus-chat",
+      "file": "FLOTA_PRIVADA/nexus-chat.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Chat Nexus: aplicación Next.js con Prisma y base de datos propia."
+    },
+    {
+      "id": "gh-private-niche-lang-app",
+      "title": "niche-lang-app",
+      "file": "FLOTA_PRIVADA/niche-lang-app.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-noir-informatica-privada-barcelona",
+      "title": "noir-informatica-privada-barcelona",
+      "file": "FLOTA_PRIVADA/noir-informatica-privada-barcelona.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Informática privada en Barcelona: sitio de servicios con cliente y servidor."
+    },
+    {
+      "id": "gh-private-omniscraper",
+      "title": "omniscraper",
+      "file": "FLOTA_PRIVADA/omniscraper.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Motor híbrido de extracción de leads: Google Places API (búsqueda de negocios)"
+    },
+    {
+      "id": "gh-private-orchestrate-main",
+      "title": "orchestrate-main",
+      "file": "FLOTA_PRIVADA/orchestrate-main.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-oss-compass",
+      "title": "oss-compass",
+      "file": "FLOTA_PRIVADA/oss-compass.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "oss-compass - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-pbr-validator",
+      "title": "pbr-validator",
+      "file": "FLOTA_PRIVADA/pbr-validator.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Validates PBR texture sets for correctness and compatibility with game engines."
+    },
+    {
+      "id": "gh-private-platform3-engine",
+      "title": "platform3-engine",
+      "file": "FLOTA_PRIVADA/platform3-engine.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "platform3-engine - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-premium-factory",
+      "title": "premium-factory",
+      "file": "FLOTA_PRIVADA/premium-factory.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-presupuestador-fotografos-001",
+      "title": "presupuestador-fotografos-001",
+      "file": "FLOTA_PRIVADA/presupuestador-fotografos-001.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "LumaQuote: presupuestador profesional para fotógrafos, auditado y listo para entregar"
+    },
+    {
+      "id": "gh-private-pvc-u-core",
+      "title": "pvc-u-core",
+      "file": "FLOTA_PRIVADA/pvc-u-core.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Recovered project source from Google Drive"
+    },
+    {
+      "id": "gh-private-qbp-core",
+      "title": "qbp-core",
+      "file": "FLOTA_PRIVADA/qbp-core.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "qbp-core - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-racoeditorial-src",
+      "title": "racoeditorial-src",
+      "file": "FLOTA_PRIVADA/racoeditorial-src.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "comercio",
+      "summary": "Módulo PrestaShop unificado más el sitio de presentación y las pruebas de empaquetado que verifican qué archivos se enví"
+    },
+    {
+      "id": "gh-private-rea-morluto",
+      "title": "rea-morluto",
+      "file": "FLOTA_PRIVADA/rea-morluto.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "REA — Reverse Engineer Anything: copia de trabajo del proyecto, con documentación en más de 25 idiomas."
+    },
+    {
+      "id": "gh-private-registro-proyectos-2026",
+      "title": "registro-proyectos-2026",
+      "file": "FLOTA_PRIVADA/registro-proyectos-2026.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "registro-proyectos-2026 - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-repopilot-gobernanza-repos",
+      "title": "repopilot-gobernanza-repos",
+      "file": "FLOTA_PRIVADA/repopilot-gobernanza-repos.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "repopilot-gobernanza-repos - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-retro-belentani-os",
+      "title": "retro-belentani-os",
+      "file": "FLOTA_PRIVADA/retro-belentani-os.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Repositorio de trabajo local"
+    },
+    {
+      "id": "gh-private-saas-plasma",
+      "title": "saas-plasma",
+      "file": "FLOTA_PRIVADA/saas-plasma.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Plasma Audit — audita repositorios de GitHub con score documental y de producción (SDD, CI, tests, seguridad, deploy)."
+    },
+    {
+      "id": "gh-private-sabons-alejandra-site",
+      "title": "sabons-alejandra-site",
+      "file": "FLOTA_PRIVADA/sabons-alejandra-site.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Sitio de jabones artesanos de Alejandra: catálogo y presentación."
+    },
+    {
+      "id": "gh-private-skillforge",
+      "title": "skillforge",
+      "file": "FLOTA_PRIVADA/skillforge.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "skillforge - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-system-one-unified",
+      "title": "system-one-unified",
+      "file": "FLOTA_PRIVADA/system-one-unified.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "System One — motor de decisiones tipado, determinista y offline (POST /v1/systemone)"
+    },
+    {
+      "id": "gh-private-temporal-artifact-detector",
+      "title": "temporal-artifact-detector",
+      "file": "FLOTA_PRIVADA/temporal-artifact-detector.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Python tool for detecting flickering and temporal artifacts in AI-generated videos."
+    },
+    {
+      "id": "gh-private-universidad-ciberseguridad",
+      "title": "universidad-ciberseguridad",
+      "file": "FLOTA_PRIVADA/universidad-ciberseguridad.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-ux-academy",
+      "title": "ux-academy",
+      "file": "FLOTA_PRIVADA/ux-academy.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-william-recursos-educativos",
+      "title": "william-recursos-educativos",
+      "file": "FLOTA_PRIVADA/william-recursos-educativos.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "william-recursos-educativos - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-workflow-orchestrator",
+      "title": "workflow-orchestrator",
+      "file": "FLOTA_PRIVADA/workflow-orchestrator.md",
+      "source": "GitHub privado",
+      "group": "05 PLATAFORMA Y HERRAMIENTAS",
+      "arch": "servicio",
+      "summary": "Orquestador de workflows y automatización del ecosistema Belentani."
+    },
+    {
+      "id": "gh-private-03-DUCK-WEB-build-everything",
+      "title": "03-DUCK-WEB-build-everything",
+      "file": "FLOTA_PRIVADA/03-DUCK-WEB-build-everything.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "03-DUCK-WEB-build-everything - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-08-AION-WORKFORCE",
+      "title": "08-AION-WORKFORCE",
+      "file": "FLOTA_PRIVADA/08-AION-WORKFORCE.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "08-AION-WORKFORCE - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-3d-portfolio",
+      "title": "3d-portfolio",
+      "file": "FLOTA_PRIVADA/3d-portfolio.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "webgl3d",
+      "summary": "3d-portfolio - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-ArteQueVeste-Entrega-2026",
+      "title": "ArteQueVeste-Entrega-2026",
+      "file": "FLOTA_PRIVADA/ArteQueVeste-Entrega-2026.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "ArteQueVeste-Entrega-2026 - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-BRAIN",
+      "title": "BRAIN",
+      "file": "FLOTA_PRIVADA/BRAIN.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "BRAIN - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-Compa-ero-de-Windows-Similar-a-Widget-Flotante-en-Android",
+      "title": "Compa-ero-de-Windows-Similar-a-Widget-Flotante-en-Android",
+      "file": "FLOTA_PRIVADA/Compa-ero-de-Windows-Similar-a-Widget-Flotante-en-Android.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Compa-ero-de-Windows-Similar-a-Widget-Flotante-en-Android - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-Construye-Belentani_-Coder-Local-Independiente-de-API-y-IA",
+      "title": "Construye-Belentani_-Coder-Local-Independiente-de-API-y-IA",
+      "file": "FLOTA_PRIVADA/Construye-Belentani_-Coder-Local-Independiente-de-API-y-IA.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Construye-Belentani_-Coder-Local-Independiente-de-API-y-IA - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-DUCK-STUDIO-LOCAL-WIN11",
+      "title": "DUCK-STUDIO-LOCAL-WIN11",
+      "file": "FLOTA_PRIVADA/DUCK-STUDIO-LOCAL-WIN11.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "DUCK-STUDIO-LOCAL-WIN11 - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-DUCK-STUDIO-WIN11",
+      "title": "DUCK-STUDIO-WIN11",
+      "file": "FLOTA_PRIVADA/DUCK-STUDIO-WIN11.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "DUCK-STUDIO-WIN11 - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-Myopenhands",
+      "title": "Myopenhands",
+      "file": "FLOTA_PRIVADA/Myopenhands.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Myopenhands - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-PsychoDecode-AI",
+      "title": "PsychoDecode-AI",
+      "file": "FLOTA_PRIVADA/PsychoDecode-AI.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Analizador básico de conversaciones en TXT, DOCX y PDF para generar un informe PDF con:"
+    },
+    {
+      "id": "gh-private-SoulX-Singer",
+      "title": "SoulX-Singer",
+      "file": "FLOTA_PRIVADA/SoulX-Singer.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "SoulX-Singer - sintesis de voz cantada (mirror privado)."
+    },
+    {
+      "id": "gh-private-aPlan-de-Adquisici-n-de-Informaci-n-y-Ejecuci-n-Automatizada",
+      "title": "aPlan-de-Adquisici-n-de-Informaci-n-y-Ejecuci-n-Automatizada",
+      "file": "FLOTA_PRIVADA/aPlan-de-Adquisici-n-de-Informaci-n-y-Ejecuci-n-Automatizada.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "aPlan-de-Adquisici-n-de-Informaci-n-y-Ejecuci-n-Automatizada - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-ai-command-center-level10",
+      "title": "ai-command-center-level10",
+      "file": "FLOTA_PRIVADA/ai-command-center-level10.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "ai-command-center-level10 - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-ai-fashion-app-frontend",
+      "title": "ai-fashion-app-frontend",
+      "file": "FLOTA_PRIVADA/ai-fashion-app-frontend.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "ai-fashion-app-frontend - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-api-key-mcp",
+      "title": "api-key-mcp",
+      "file": "FLOTA_PRIVADA/api-key-mcp.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": ""
+    },
+    {
+      "id": "gh-private-artequeveste-store-audited",
+      "title": "artequeveste-store-audited",
+      "file": "FLOTA_PRIVADA/artequeveste-store-audited.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "servicio",
+      "summary": "artequeveste-store-audited - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-aurea3d-premium-archivo",
+      "title": "aurea3d-premium-archivo",
+      "file": "FLOTA_PRIVADA/aurea3d-premium-archivo.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "webgl3d",
+      "summary": "Archivo privado del código, la auditoría y las versiones de Aurea3D Premium, con el resumen de conversación que lo origi"
+    },
+    {
+      "id": "gh-private-automations",
+      "title": "automations",
+      "file": "FLOTA_PRIVADA/automations.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "automations - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-autonomous-flow",
+      "title": "autonomous-flow",
+      "file": "FLOTA_PRIVADA/autonomous-flow.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "autonomous-flow - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-backend_aportaciones_software01",
+      "title": "backend_aportaciones_software01",
+      "file": "FLOTA_PRIVADA/backend_aportaciones_software01.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "backend_aportaciones_software01 - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-barcelona-web-dev",
+      "title": "barcelona-web-dev",
+      "file": "FLOTA_PRIVADA/barcelona-web-dev.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "barcelona-web-dev - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belent-cad",
+      "title": "belent-cad",
+      "file": "FLOTA_PRIVADA/belent-cad.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "webgl3d",
+      "summary": "Open-source architectural CAD for architects: paper-sketch digitization to 3D, photorealistic renders and standards bank"
+    },
+    {
+      "id": "gh-private-belentani-artist-universe",
+      "title": "belentani-artist-universe",
+      "file": "FLOTA_PRIVADA/belentani-artist-universe.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "webgl3d",
+      "summary": "Artist Universe | WebGL, discography and visuals"
+    },
+    {
+      "id": "gh-private-belentani-atlas",
+      "title": "belentani-atlas",
+      "file": "FLOTA_PRIVADA/belentani-atlas.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Atlas editorial público con procedencia explícita para el universo Belentani"
+    },
+    {
+      "id": "gh-private-belentani-code-windows",
+      "title": "belentani-code-windows",
+      "file": "FLOTA_PRIVADA/belentani-code-windows.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-code-windows - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-control-panel",
+      "title": "belentani-control-panel",
+      "file": "FLOTA_PRIVADA/belentani-control-panel.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": ""
+    },
+    {
+      "id": "gh-private-belentani-enterprise-machine",
+      "title": "belentani-enterprise-machine",
+      "file": "FLOTA_PRIVADA/belentani-enterprise-machine.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-enterprise-machine - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-es-neon",
+      "title": "belentani-es-neon",
+      "file": "FLOTA_PRIVADA/belentani-es-neon.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-es-neon - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-escritorio7",
+      "title": "belentani-escritorio7",
+      "file": "FLOTA_PRIVADA/belentani-escritorio7.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": ""
+    },
+    {
+      "id": "gh-private-belentani-experience-tour",
+      "title": "belentani-experience-tour",
+      "file": "FLOTA_PRIVADA/belentani-experience-tour.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-experience-tour - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-gateway",
+      "title": "belentani-gateway",
+      "file": "FLOTA_PRIVADA/belentani-gateway.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-gateway - gateway de IA"
+    },
+    {
+      "id": "gh-private-belentani-github-catalogo-minimalista",
+      "title": "belentani-github-catalogo-minimalista",
+      "file": "FLOTA_PRIVADA/belentani-github-catalogo-minimalista.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-github-catalogo-minimalista - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-local",
+      "title": "belentani-local",
+      "file": "FLOTA_PRIVADA/belentani-local.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Recovered project source from Google Drive"
+    },
+    {
+      "id": "gh-private-belentani-max-potential",
+      "title": "belentani-max-potential",
+      "file": "FLOTA_PRIVADA/belentani-max-potential.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-max-potential - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-monorepo",
+      "title": "belentani-monorepo",
+      "file": "FLOTA_PRIVADA/belentani-monorepo.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-monorepo - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-neural-icons",
+      "title": "belentani-neural-icons",
+      "file": "FLOTA_PRIVADA/belentani-neural-icons.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "diseno",
+      "summary": "belentani-neural-icons - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-office-pack-2027",
+      "title": "belentani-office-pack-2027",
+      "file": "FLOTA_PRIVADA/belentani-office-pack-2027.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Recovered project source from Google Drive"
+    },
+    {
+      "id": "gh-private-belentani-omg-portal",
+      "title": "belentani-omg-portal",
+      "file": "FLOTA_PRIVADA/belentani-omg-portal.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "webgl3d",
+      "summary": "belentani-omg-portal - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-omni-industrial",
+      "title": "belentani-omni-industrial",
+      "file": "FLOTA_PRIVADA/belentani-omni-industrial.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Generador de playlists con IA (Gemini) con modo Fiesta, memoria de sesión y empaquetado Android con Capacitor."
+    },
+    {
+      "id": "gh-private-belentani-ops",
+      "title": "belentani-ops",
+      "file": "FLOTA_PRIVADA/belentani-ops.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-ops - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-python-template",
+      "title": "belentani-python-template",
+      "file": "FLOTA_PRIVADA/belentani-python-template.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Canonical Python template for Belentani backend services — FastAPI + Pydantic + SQLModel + uv + Ruff + pytest + OpenTele"
+    },
+    {
+      "id": "gh-private-belentani-saas-base",
+      "title": "belentani-saas-base",
+      "file": "FLOTA_PRIVADA/belentani-saas-base.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-saas-base - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-space-portal",
+      "title": "belentani-space-portal",
+      "file": "FLOTA_PRIVADA/belentani-space-portal.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "webgl3d",
+      "summary": "belentani-space-portal - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-the-experience",
+      "title": "belentani-the-experience",
+      "file": "FLOTA_PRIVADA/belentani-the-experience.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-the-experience - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-unify",
+      "title": "belentani-unify",
+      "file": "FLOTA_PRIVADA/belentani-unify.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-unify - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-voz",
+      "title": "belentani-voz",
+      "file": "FLOTA_PRIVADA/belentani-voz.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-voz - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-web",
+      "title": "belentani-web",
+      "file": "FLOTA_PRIVADA/belentani-web.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-web - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-workspace",
+      "title": "belentani-workspace",
+      "file": "FLOTA_PRIVADA/belentani-workspace.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "belentani-workspace - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentaniexperience",
+      "title": "belentaniexperience",
+      "file": "FLOTA_PRIVADA/belentaniexperience.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Experiencia web de Belentani en TypeScript y React 19, con pipeline de calidad en CI sobre cada push."
+    },
+    {
+      "id": "gh-private-build-everything",
+      "title": "build-everything",
+      "file": "FLOTA_PRIVADA/build-everything.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "build-everything - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-capacity-gate-autopilot",
+      "title": "capacity-gate-autopilot",
+      "file": "FLOTA_PRIVADA/capacity-gate-autopilot.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "capacity-gate-autopilot - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-cassandra-belentani-complex",
+      "title": "cassandra-belentani-complex",
+      "file": "FLOTA_PRIVADA/cassandra-belentani-complex.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "cassandra-belentani-complex - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-catalonia-booking",
+      "title": "catalonia-booking",
+      "file": "FLOTA_PRIVADA/catalonia-booking.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "comercio",
+      "summary": "Catalonia Booking System"
+    },
+    {
+      "id": "gh-private-cinematic-prompt-formatter",
+      "title": "cinematic-prompt-formatter",
+      "file": "FLOTA_PRIVADA/cinematic-prompt-formatter.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "social",
+      "summary": "Translate cinematic language into optimized prompts for Stable Diffusion, Flux, and SDXL models."
+    },
+    {
+      "id": "gh-private-circuit-ai-support",
+      "title": "circuit-ai-support",
+      "file": "FLOTA_PRIVADA/circuit-ai-support.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "circuit-ai-support - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-comfyui-json-compiler",
+      "title": "comfyui-json-compiler",
+      "file": "FLOTA_PRIVADA/comfyui-json-compiler.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "social",
+      "summary": "Translate natural language creative briefs into valid ComfyUI JSON workflows using LLMs."
+    },
+    {
+      "id": "gh-private-coro-code",
+      "title": "coro-code",
+      "file": "FLOTA_PRIVADA/coro-code.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": ""
+    },
+    {
+      "id": "gh-private-criba",
+      "title": "criba",
+      "file": "FLOTA_PRIVADA/criba.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "criba - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-cuidamar-privacidad-portable",
+      "title": "cuidamar-privacidad-portable",
+      "file": "FLOTA_PRIVADA/cuidamar-privacidad-portable.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "cuidamar-privacidad-portable - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-cv-studio",
+      "title": "cv-studio",
+      "file": "FLOTA_PRIVADA/cv-studio.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "cv-studio - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-diamante-fotorealista",
+      "title": "diamante-fotorealista",
+      "file": "FLOTA_PRIVADA/diamante-fotorealista.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Estudio del diamante fotorealista Belentani (IOR 2.417)."
+    },
+    {
+      "id": "gh-private-docker-workforce",
+      "title": "docker-workforce",
+      "file": "FLOTA_PRIVADA/docker-workforce.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "docker-workforce - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-2026",
+      "title": "duck-2026",
+      "file": "FLOTA_PRIVADA/duck-2026.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "duck-2026 - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-apps-web",
+      "title": "duck-apps-web",
+      "file": "FLOTA_PRIVADA/duck-apps-web.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "duck-apps-web - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-docs",
+      "title": "duck-docs",
+      "file": "FLOTA_PRIVADA/duck-docs.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "duck-docs - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-full-studio-pro",
+      "title": "duck-full-studio-pro",
+      "file": "FLOTA_PRIVADA/duck-full-studio-pro.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "duck-full-studio-pro - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-hub",
+      "title": "duck-hub",
+      "file": "FLOTA_PRIVADA/duck-hub.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "duck-hub - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-lucas-artista",
+      "title": "duck-lucas-artista",
+      "file": "FLOTA_PRIVADA/duck-lucas-artista.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "duck-lucas-artista - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-repo-final",
+      "title": "duck-repo-final",
+      "file": "FLOTA_PRIVADA/duck-repo-final.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "duck-repo-final - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-studio-delivery",
+      "title": "duck-studio-delivery",
+      "file": "FLOTA_PRIVADA/duck-studio-delivery.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "duck-studio-delivery - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-studio-suite",
+      "title": "duck-studio-suite",
+      "file": "FLOTA_PRIVADA/duck-studio-suite.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "duck-studio-suite - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-studio-unified",
+      "title": "duck-studio-unified",
+      "file": "FLOTA_PRIVADA/duck-studio-unified.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "duck-studio-unified - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-unified-master",
+      "title": "duck-unified-master",
+      "file": "FLOTA_PRIVADA/duck-unified-master.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "duck-unified-master - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-eau-noire",
+      "title": "eau-noire",
+      "file": "FLOTA_PRIVADA/eau-noire.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "50 herramientas de código abierto para operaciones unipersonales en la nube"
+    },
+    {
+      "id": "gh-private-escaneo-seguridad",
+      "title": "escaneo-seguridad",
+      "file": "FLOTA_PRIVADA/escaneo-seguridad.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "escaneo-seguridad - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-fashion-stylist-ai",
+      "title": "fashion-stylist-ai",
+      "file": "FLOTA_PRIVADA/fashion-stylist-ai.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "fashion-stylist-ai - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-forja-enterprise",
+      "title": "forja-enterprise",
+      "file": "FLOTA_PRIVADA/forja-enterprise.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "FORJA es un control plane para la gobernanza de ingeniería asistida por IA. El runtime actual combina React 19, Express,"
+    },
+    {
+      "id": "gh-private-fuera-del-relato",
+      "title": "fuera-del-relato",
+      "file": "FLOTA_PRIVADA/fuera-del-relato.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Fuera del Relato - ensayo/proyecto literario de Pedro Belentani."
+    },
+    {
+      "id": "gh-private-guia-ia-web",
+      "title": "guia-ia-web",
+      "file": "FLOTA_PRIVADA/guia-ia-web.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "guia-ia-web - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-harmonia-hub",
+      "title": "harmonia-hub",
+      "file": "FLOTA_PRIVADA/harmonia-hub.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "harmonia-hub - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-heyduck-github-12scripts",
+      "title": "heyduck-github-12scripts",
+      "file": "FLOTA_PRIVADA/heyduck-github-12scripts.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "heyduck-github-12scripts - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-ilacaf-taller-ia",
+      "title": "ilacaf-taller-ia",
+      "file": "FLOTA_PRIVADA/ilacaf-taller-ia.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "ilacaf-taller-ia - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-latam-europa",
+      "title": "latam-europa",
+      "file": "FLOTA_PRIVADA/latam-europa.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "latam-europa - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-latent-consistency-bench",
+      "title": "latent-consistency-bench",
+      "file": "FLOTA_PRIVADA/latent-consistency-bench.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "latent-consistency-bench - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-letra-office",
+      "title": "letra-office",
+      "file": "FLOTA_PRIVADA/letra-office.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "musica",
+      "summary": "letra-office - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-linux-power",
+      "title": "linux-power",
+      "file": "FLOTA_PRIVADA/linux-power.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "linux-power - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-litellm-gateway",
+      "title": "litellm-gateway",
+      "file": "FLOTA_PRIVADA/litellm-gateway.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "litellm-gateway - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-lumen-local-studio",
+      "title": "lumen-local-studio",
+      "file": "FLOTA_PRIVADA/lumen-local-studio.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "lumen-local-studio - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-lumina-ai-es",
+      "title": "lumina-ai-es",
+      "file": "FLOTA_PRIVADA/lumina-ai-es.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Recovered project source from Google Drive"
+    },
+    {
+      "id": "gh-private-lupa",
+      "title": "lupa",
+      "file": "FLOTA_PRIVADA/lupa.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "lupa - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-metricool-pvcu-dashboard-audited",
+      "title": "metricool-pvcu-dashboard-audited",
+      "file": "FLOTA_PRIVADA/metricool-pvcu-dashboard-audited.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "servicio",
+      "summary": "metricool-pvcu-dashboard-audited - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-misaas",
+      "title": "misaas",
+      "file": "FLOTA_PRIVADA/misaas.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "misaas - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-modern-creative-web",
+      "title": "modern-creative-web",
+      "file": "FLOTA_PRIVADA/modern-creative-web.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "modern-creative-web - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-money-machine-24h",
+      "title": "money-machine-24h",
+      "file": "FLOTA_PRIVADA/money-machine-24h.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "money-machine-24h - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-n8n-instagram-automation",
+      "title": "n8n-instagram-automation",
+      "file": "FLOTA_PRIVADA/n8n-instagram-automation.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "n8n-instagram-automation - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-neon",
+      "title": "neon",
+      "file": "FLOTA_PRIVADA/neon.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Neon — cyberpunk visual experiment and generative art playground"
+    },
+    {
+      "id": "gh-private-nexus-machine-ops",
+      "title": "nexus-machine-ops",
+      "file": "FLOTA_PRIVADA/nexus-machine-ops.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "nexus-machine-ops - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-notebook-lite",
+      "title": "notebook-lite",
+      "file": "FLOTA_PRIVADA/notebook-lite.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "notebook-lite - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-ocr-legal-apex",
+      "title": "ocr-legal-apex",
+      "file": "FLOTA_PRIVADA/ocr-legal-apex.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "OCR Legal Apex es una estación de trabajo documental premium para convertir imágenes y PDFs multipágina en texto editabl"
+    },
+    {
+      "id": "gh-private-one",
+      "title": "one",
+      "file": "FLOTA_PRIVADA/one.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "one - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-p30pro-camera",
+      "title": "p30pro-camera",
+      "file": "FLOTA_PRIVADA/p30pro-camera.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "App de cámara para Huawei P30 Pro: análisis y control desde el móvil."
+    },
+    {
+      "id": "gh-private-paea-enterprise",
+      "title": "paea-enterprise",
+      "file": "FLOTA_PRIVADA/paea-enterprise.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "paea-enterprise - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-pedro-premium-hub",
+      "title": "pedro-premium-hub",
+      "file": "FLOTA_PRIVADA/pedro-premium-hub.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "pedro-premium-hub - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-proofmesh",
+      "title": "proofmesh",
+      "file": "FLOTA_PRIVADA/proofmesh.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "servicio",
+      "summary": "proofmesh - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-ps-lm-local-powershell",
+      "title": "ps-lm-local-powershell",
+      "file": "FLOTA_PRIVADA/ps-lm-local-powershell.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "ps-lm-local-powershell - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-pvc-u-frontend",
+      "title": "pvc-u-frontend",
+      "file": "FLOTA_PRIVADA/pvc-u-frontend.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "pvc-u-frontend - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-qwen-input-cache-max-context",
+      "title": "qwen-input-cache-max-context",
+      "file": "FLOTA_PRIVADA/qwen-input-cache-max-context.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "diseno",
+      "summary": "Complemento independiente para Qwen Code y Alibaba Cloud Model Studio que reduce tokens de entrada y maximiza el context"
+    },
+    {
+      "id": "gh-private-qwencloud-ai",
+      "title": "qwencloud-ai",
+      "file": "FLOTA_PRIVADA/qwencloud-ai.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "qwencloud-ai - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-raco-de-patricia",
+      "title": "raco-de-patricia",
+      "file": "FLOTA_PRIVADA/raco-de-patricia.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": ""
+    },
+    {
+      "id": "gh-private-raco-patricia-premium",
+      "title": "raco-patricia-premium",
+      "file": "FLOTA_PRIVADA/raco-patricia-premium.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "raco-patricia-premium - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-racoglass",
+      "title": "racoglass",
+      "file": "FLOTA_PRIVADA/racoglass.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "comercio",
+      "summary": "Módulo PrestaShop racoglass v1.0.5: fuente PHP y empaquetado"
+    },
+    {
+      "id": "gh-private-remote-desktop-commander",
+      "title": "remote-desktop-commander",
+      "file": "FLOTA_PRIVADA/remote-desktop-commander.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": ""
+    },
+    {
+      "id": "gh-private-rh-fiscal-ultra-web",
+      "title": "rh-fiscal-ultra-web",
+      "file": "FLOTA_PRIVADA/rh-fiscal-ultra-web.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "RH Fiscal Ultra Web: local fiscal and financial scenario simulator"
+    },
+    {
+      "id": "gh-private-rotalog",
+      "title": "rotalog",
+      "file": "FLOTA_PRIVADA/rotalog.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "RotáLog - sistema de gestao de entregas e rotas (Node 22 + SQLite nativo; codigo proprio). 15/15 testes."
+    },
+    {
+      "id": "gh-private-scroll-world",
+      "title": "scroll-world",
+      "file": "FLOTA_PRIVADA/scroll-world.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "scroll-world - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-superpowers",
+      "title": "superpowers",
+      "file": "FLOTA_PRIVADA/superpowers.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": ""
+    },
+    {
+      "id": "gh-private-swarm",
+      "title": "swarm",
+      "file": "FLOTA_PRIVADA/swarm.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "swarm - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-uaol-machine-realm",
+      "title": "uaol-machine-realm",
+      "file": "FLOTA_PRIVADA/uaol-machine-realm.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "uaol-machine-realm - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-universal-impact-suite-index",
+      "title": "universal-impact-suite-index",
+      "file": "FLOTA_PRIVADA/universal-impact-suite-index.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "universal-impact-suite-index - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-ux-academy-professional-program",
+      "title": "ux-academy-professional-program",
+      "file": "FLOTA_PRIVADA/ux-academy-professional-program.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "UX Academy | recovered source and local-first educational program"
+    },
+    {
+      "id": "gh-private-vercel-ai-gateway",
+      "title": "vercel-ai-gateway",
+      "file": "FLOTA_PRIVADA/vercel-ai-gateway.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "vercel-ai-gateway - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-vertical-content-orchestrator",
+      "title": "vertical-content-orchestrator",
+      "file": "FLOTA_PRIVADA/vertical-content-orchestrator.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "Orquestador de contenido vertical - pipeline para Reels/Shorts/TikTok."
+    },
+    {
+      "id": "gh-private-voice-ai-agency",
+      "title": "voice-ai-agency",
+      "file": "FLOTA_PRIVADA/voice-ai-agency.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "voice-ai-agency - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-william.game",
+      "title": "william.game",
+      "file": "FLOTA_PRIVADA/william.game.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "william.game - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-win11-workspace",
+      "title": "win11-workspace",
+      "file": "FLOTA_PRIVADA/win11-workspace.md",
+      "source": "GitHub privado",
+      "group": "06 RESTO",
+      "arch": "ai_platform",
+      "summary": "win11-workspace - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-MusicAI_Production",
+      "title": "MusicAI_Production",
+      "file": "FLOTA_PRIVADA/MusicAI_Production.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "MusicAI_Production - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-ai-music-production-lab-commerce-os",
+      "title": "ai-music-production-lab-commerce-os",
+      "file": "FLOTA_PRIVADA/ai-music-production-lab-commerce-os.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "ai-music-production-lab-commerce-os - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-audio-visualizer",
+      "title": "audio-visualizer",
+      "file": "FLOTA_PRIVADA/audio-visualizer.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "audio-visualizer - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-belentani-audio-masters-privados",
+      "title": "belentani-audio-masters-privados",
+      "file": "FLOTA_PRIVADA/belentani-audio-masters-privados.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "Snapshot full-stack del ecosistema Belentani (2026-08-08) - preservacion."
+    },
+    {
+      "id": "gh-private-belentani-canciones",
+      "title": "belentani-canciones",
+      "file": "FLOTA_PRIVADA/belentani-canciones.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "Belentani ecosystem"
+    },
+    {
+      "id": "gh-private-belentani-visual-engine",
+      "title": "belentani-visual-engine",
+      "file": "FLOTA_PRIVADA/belentani-visual-engine.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "Motor visual Three.js procedural del lore Belentani."
+    },
+    {
+      "id": "gh-private-duck-lab-music-creator",
+      "title": "duck-lab-music-creator",
+      "file": "FLOTA_PRIVADA/duck-lab-music-creator.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "duck-lab-music-creator - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-music-lab",
+      "title": "duck-music-lab",
+      "file": "FLOTA_PRIVADA/duck-music-lab.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "duck-music-lab - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-producao-musical",
+      "title": "duck-producao-musical",
+      "file": "FLOTA_PRIVADA/duck-producao-musical.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "duck-producao-musical - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-duck-producao-musical-conhecimento",
+      "title": "duck-producao-musical-conhecimento",
+      "file": "FLOTA_PRIVADA/duck-producao-musical-conhecimento.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "duck-producao-musical-conhecimento - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-firefly-studio-web",
+      "title": "firefly-studio-web",
+      "file": "FLOTA_PRIVADA/firefly-studio-web.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "Firefly Studio - web del estudio creativo audiovisual."
+    },
+    {
+      "id": "gh-private-heyduck-rebuild",
+      "title": "heyduck-rebuild",
+      "file": "FLOTA_PRIVADA/heyduck-rebuild.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "Portfolio web de Duck (Duck4x), produtor musical, beatmaker e engenheiro de som de Aracaju, Sergipe, Brasil."
+    },
+    {
+      "id": "gh-private-music-os-interface",
+      "title": "music-os-interface",
+      "file": "FLOTA_PRIVADA/music-os-interface.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "Recovered project source from Google Drive"
+    },
+    {
+      "id": "gh-private-pedro-belentani-blog",
+      "title": "pedro-belentani-blog",
+      "file": "FLOTA_PRIVADA/pedro-belentani-blog.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "pedro-belentani-blog - recuperado desde copia local verificada"
+    },
+    {
+      "id": "gh-private-pedro-belentani-blog-neural",
+      "title": "pedro-belentani-blog-neural",
+      "file": "FLOTA_PRIVADA/pedro-belentani-blog-neural.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "Recovered project source from Google Drive"
+    },
+    {
+      "id": "gh-private-sonix-elite-ai-enterprise",
+      "title": "sonix-elite-ai-enterprise",
+      "file": "FLOTA_PRIVADA/sonix-elite-ai-enterprise.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "Sonix Elite AI - Billion-dollar enterprise music AI SaaS audited 10/10 across 6 dimensions"
+    },
+    {
+      "id": "gh-private-webcam-audio-visualizer",
+      "title": "webcam-audio-visualizer",
+      "file": "FLOTA_PRIVADA/webcam-audio-visualizer.md",
+      "source": "GitHub privado",
+      "group": "90 PERSONAL NO DESPLEGAR",
+      "arch": "musica",
+      "summary": "Respaldo local subido 2026-09-28"
+    },
+    {
+      "id": "drive-NOIACORE.COM_LAB_Release_1.0",
+      "title": "NOIACORE.COM · LAB — Release 1.0",
+      "file": "DRIVE_PROYECTOS/NOIACORE.COM_LAB_Release_1.0.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "webgl3d",
+      "summary": "Carpeta `1vOnp17Beht-wBN23qKiTT4F9QUI-5DRc` con 19 ficheros: 14 capturas `01-portada-intro.png` a `13-movil-spatial.png`, `audit-490545a.json`, `ENTREGA · NOIACORE LAB 1.0 (490545a) · v2`, `ENTREGA · NOIACORE LAB 1.0 · P"
+    },
+    {
+      "id": "drive-BlueSails_Fleet_entrega_1.0",
+      "title": "BlueSails Fleet · entrega 1.0",
+      "file": "DRIVE_PROYECTOS/BlueSails_Fleet_entrega_1.0.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "comercio",
+      "summary": "Carpeta `1mHLzUkzP3bwXRWBlFMEwF4aeyaI2ifPA`: `bluesails-fleet-1.0.0-src.zip`, `deploy.zip`, `standalone.zip`, `git.bundle`, `site-bundle.json` (111 KB), `ENTREGA.md`, `PRESTASHOP.md`. Ocho repos privados del grupo 01 COM"
+    },
+    {
+      "id": "drive-BELENTANI_PLATAFORMA_2027",
+      "title": "BELENTANI · PLATAFORMA 2027",
+      "file": "DRIVE_PROYECTOS/BELENTANI_PLATAFORMA_2027.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "servicio",
+      "summary": "Carpeta `1DSRJ2xtMm18ZIjW29Lt-yqoLIwBCnEOA` con 8 dominios: `00 · INDICE Y RELATORIO`, `01 · FLOTA 383 REPOSITORIOS`, `02 · DESPLIEGUES Y URLS`, `03 · SEGURIDAD Y LICENCIAS`, `04 · COMERCIAL CATAMARAN`, `05 · EDUCATIVA`,"
+    },
+    {
+      "id": "drive-BELENTANI_GLOBAL_RECONSTRUCTION_2027",
+      "title": "BELENTANI GLOBAL RECONSTRUCTION 2027",
+      "file": "DRIVE_PROYECTOS/BELENTANI_GLOBAL_RECONSTRUCTION_2027.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "servicio",
+      "summary": "Carpeta `1Q2dlyWWiFmW4A8kNUBtaw0yMgOLOfhV_`: `ace-step-ui-ci-pr-13.patch`, `ace-step-ui-security.patch` (43 KB), `ace-step-ui-security-and-pr.json`, `checkpoint.json`, `DRIVE-AUDIT.md`, `drive-technical-audit.json` (113 "
+    },
+    {
+      "id": "drive-BELENTANI_flota_2027",
+      "title": "BELENTANI · flota 2027",
+      "file": "DRIVE_PROYECTOS/BELENTANI_flota_2027.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "servicio",
+      "summary": "Carpeta `1hwP0ayfCQyBHOWDRdCVaYFenGhtK85Dz` con evidencia visual de paneles: `galaxia · panel de sector.png` (377 KB), `secure-t · escritorio.png`, `win-sim · casos.png`."
+    },
+    {
+      "id": "drive-BELENTANI_Estudio_Rojo_Archivo_creativo",
+      "title": "BELENTANI · Estudio Rojo · Archivo creativo",
+      "file": "DRIVE_PROYECTOS/BELENTANI_Estudio_Rojo_Archivo_creativo.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "musica",
+      "summary": "Carpeta `1AMm_YTxsSzemJ_awQ03U_ttq5m3aWoM2`: archivo creativo de la era roja/escarlata del ecosistema."
+    },
+    {
+      "id": "drive-03_MUSICA_Cat_logo_can_nico_y_masters_OBRA_PROTEGIDA",
+      "title": "03_MUSICA · Catálogo canónico y masters (OBRA PROTEGIDA)",
+      "file": "DRIVE_PROYECTOS/03_MUSICA_Cat_logo_can_nico_y_masters_OBRA_PROTEGIDA.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "musica",
+      "summary": "Carpeta `1I9MfmnfSdKpu43QSlRHhf74MeYPN-Fhu` con 90 elementos: `Judas_MASTER_24bit_48kHz_ALTA_SEL.wav`, `Judas_MASTER_320k_FINAL.mp3`, `La_deuda_Master_24bit_48kHz.wav`, `Judas_cover_3000.jpg`, `LEEME_DISTROKID.txt`, `THE"
+    },
+    {
+      "id": "drive-BELENTANI_SONGWRITING_DNA_v3.0_y_letras_y_concepto",
+      "title": "BELENTANI — SONGWRITING DNA v3.0 y letras y concepto",
+      "file": "DRIVE_PROYECTOS/BELENTANI_SONGWRITING_DNA_v3.0_y_letras_y_concepto.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "musica",
+      "summary": "Documento `1p7C1PUW8tnWeFpAt1rCWl0_BFEtC4e1fmw2KAxPegj0` más carpetas `00_LETRAS_Y_CONCEPTO` (`1EUWLcb26pfS8QBEsnH3yqlqWUmCywGpo`), `Letras_EN_ES_PT_y_Analisis_de_Coherencia.md`, `BLACK CHASSIS`, `PETER'S CHAPEL`, `A CAP"
+    },
+    {
+      "id": "drive-04_IMAGENES_Y_MEDIA_Referencias_visuales_y_portadas",
+      "title": "04_IMAGENES_Y_MEDIA · Referencias visuales y portadas",
+      "file": "DRIVE_PROYECTOS/04_IMAGENES_Y_MEDIA_Referencias_visuales_y_portadas.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "diseno",
+      "summary": "Carpeta `04_IMAGENES_Y_MEDIA` (`1v5y_AmVJ8molQFrb1zpqKhl9VxaQIi27`) y `BELENTANI - Referencias visuales` (`18Si1Civ1UySJpeyaUzUbqoY0UwgenjJG`, `Referencia_01..08.jpg` + `Rostro`); portadas en `1WsBS4Gg1vLLOJRIzASWiO8Ddx5"
+    },
+    {
+      "id": "drive-BELENTANI_WORKSPACE_2026-12-29_74.895_ficheros_28_ZIP",
+      "title": "BELENTANI_WORKSPACE_2026-12-29 · 74.895 ficheros / 28 ZIP",
+      "file": "DRIVE_PROYECTOS/BELENTANI_WORKSPACE_2026-12-29_74.895_ficheros_28_ZIP.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "servicio",
+      "summary": "`BELENTANI_WORKSPACE_2026-12-29_MANIFEST.json` (`1ZYdrO0i9pj28mBJ5iOxOmtX80GCa6FKn`) + `PART_001.zip`..`PART_028.zip` (28 ZIP con `unzip -t` OK y SHA-256 verificados en `VERIFICACION-FINAL-2026-12-29.md`); `INDEX · conso"
+    },
+    {
+      "id": "drive-CONSOLIDADO_PLAN_2027-01-01",
+      "title": "CONSOLIDADO · PLAN 2027-01-01",
+      "file": "DRIVE_PROYECTOS/CONSOLIDADO_PLAN_2027-01-01.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "servicio",
+      "summary": "Carpeta `1Xj85bi3JAhIvhDx9ZH3-CsgJ2EJNw6q9`: `PLAN CONSOLIDADO BELENTANI` (28 hallazgos: 10 P0, 12 P1, 6 P2), `GLOBAL ECOSYSTEM CONSOLIDATION`, `GOBIERNO`, `hallazgos.csv`, `INDEX · consolidado.html`."
+    },
+    {
+      "id": "drive-BELENTANI_El_Bosque_de_Cristal_WebGL_Fable_V2",
+      "title": "BELENTANI — El Bosque de Cristal · WebGL Fable V2",
+      "file": "DRIVE_PROYECTOS/BELENTANI_El_Bosque_de_Cristal_WebGL_Fable_V2.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "webgl3d",
+      "summary": "Carpeta `1dY64GWsFdfmc5fLgLvhUY5RtDuGY_nCp` y prototipo `1gYR0Yx1_dL-XxHf2Q2n3SDU4N8M3P0Bq` (29/10/2026): fábula cósmica en WebGL."
+    },
+    {
+      "id": "drive-BELENTANI_GALAXIA_OMEGA_SOURCE_2026-11-17",
+      "title": "BELENTANI — GALAXIA OMEGA · SOURCE 2026-11-17",
+      "file": "DRIVE_PROYECTOS/BELENTANI_GALAXIA_OMEGA_SOURCE_2026-11-17.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "webgl3d",
+      "summary": "Carpeta `1LYK14RRmi3J64HWsMKRp7S79-k7UaPJj` (fuente de la galaxia Omega) y `BELENTANI_OMEGA_COSMOS_2026-10-19` (`18rv8xKn__V0o-K2v11r3udA7jQ81akKm`)."
+    },
+    {
+      "id": "drive-BELENTANI_OPEN_STUDIO",
+      "title": "BELENTANI — OPEN STUDIO",
+      "file": "DRIVE_PROYECTOS/BELENTANI_OPEN_STUDIO.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "musica",
+      "summary": "Carpeta `1Q1UIK7886wx53qn0J7ICQ_0yEEY1gGYN`: estudio abierto de producción."
+    },
+    {
+      "id": "drive-BELENTANI_LA_CATEDRAL_Y_EL_ARCHIVO_VIVO_Omega_Monograph",
+      "title": "BELENTANI — LA CATEDRAL Y EL ARCHIVO VIVO · Omega Monograph",
+      "file": "DRIVE_PROYECTOS/BELENTANI_LA_CATEDRAL_Y_EL_ARCHIVO_VIVO_Omega_Monograph.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "marca",
+      "summary": "Carpeta `1bM26VtGYKJkvxqlbSSjSKa_Cl6nRu-AY` (26/10/2026) y documento `OMEGA Monograph` (`1x485rgF5k1OxbR4ZLkJ3O4gOhI74gE7hKDwVA37g3eg`)."
+    },
+    {
+      "id": "drive-BELENTANI_COMPOSER_STUDIO_V2.html",
+      "title": "BELENTANI_COMPOSER_STUDIO_V2.html",
+      "file": "DRIVE_PROYECTOS/BELENTANI_COMPOSER_STUDIO_V2.html.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "musica",
+      "summary": "Archivo HTML autocontenido `1QnZ_PCxcazIDB81SZjN6bDittrkv8Xs7` (20,7 KB) junto a `BELENTANI_COMPOSER_STUDIO.html` (12,3 KB) y `BELENTANI_SONGWRITING_LAB.html` (10,1 KB)."
+    },
+    {
+      "id": "drive-BELENTANI_THE_DARK_GOSPEL_14_track_production_demos",
+      "title": "BELENTANI_THE_DARK_GOSPEL · 14 track production demos",
+      "file": "DRIVE_PROYECTOS/BELENTANI_THE_DARK_GOSPEL_14_track_production_demos.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "musica",
+      "summary": "ZIP `1q76Uf0XWdtXYRKCP9KJoidOhohZsjtJv` (66,3 MB) y carpeta `THE_DARK_GOSPEL_ALBUM_2026` (`1L4ZvbivHmxH_WtnBrd_c_WuGnxS4BeBU`), con letras `PETER'S CHAPEL` y `A CAPELA DE PEDRO`."
+    },
+    {
+      "id": "drive-Entregas_de_clientela_Drive_NUVORA_CARQUIDEC_Aurea3D_cTg_SonixEliteAI",
+      "title": "Entregas de clientela Drive · NUVORA / CARQUIDEC / Aurea3D / cTg / SonixEliteAI",
+      "file": "DRIVE_PROYECTOS/Entregas_de_clientela_Drive_NUVORA_CARQUIDEC_Aurea3D_cTg_SonixEliteAI.md",
+      "source": "Google Drive",
+      "group": "Proyectos Drive",
+      "arch": "servicio",
+      "summary": "Carpeta `02_PROYECTOS` (`1Gv3HDyap7T3PFCR9ZYgihU27LhalOYyx`): `NUVORA`, `CARQUIDEC — Hernando Carrillo`, accesos directos a `Arte Que Veste — Entrega 2026`, `Aurea3D Premium` (`aurea3d-premium.zip`), `cTg Psicologia`, `F"
+    }
+  ]
+}

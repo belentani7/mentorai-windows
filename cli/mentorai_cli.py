@@ -6,7 +6,6 @@ interfaz Windows. No ejecuta comandos ni realiza acciones externas.
 
 from __future__ import annotations
 
-import os
 import sys
 from pathlib import Path
 
@@ -14,6 +13,7 @@ APP_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(APP_ROOT))
 
 from core.assistant_engine import AssistantEngine
+from core.learning_flow import LearningFlow
 from core.local_store import LocalStore
 
 
@@ -21,12 +21,16 @@ class MentorAIApp:
     def __init__(self):
         self.engine = AssistantEngine(APP_ROOT / "knowledge_base")
         self.store = LocalStore()
+        self.flow = LearningFlow(self.engine, self.store)
         self.language = self.store.get_language()
         self.running = True
 
     @staticmethod
     def clear_screen() -> None:
-        os.system("cls" if os.name == "nt" else "clear")
+        """Limpia la pantalla sin invocar un shell (coherente con 'no ejecuta comandos')."""
+        if sys.stdout.isatty():
+            sys.stdout.write("\033[2J\033[H")
+            sys.stdout.flush()
 
     def print_header(self) -> None:
         print("\n" + "=" * 68)
@@ -99,24 +103,168 @@ class MentorAIApp:
         input("\nPulsa Enter para continuar…")
 
     def show_learning_paths(self) -> None:
-        """Ofrece un itinerario comprobable sin ejecutar instrucciones del PC."""
-        paths = [path for path in self.engine.get_learning_paths() if path["topics"]]
-        if not paths:
-            print("\nNo hay rutas disponibles con el currículo instalado.")
-            input("\nPulsa Enter para continuar…")
-            return
-        print("\nRUTAS DE APRENDIZAJE")
+        """Flujo guiado: diagnostico, lecciones, ejercicios, progreso y apuntes."""
+        actions = {
+            "1": self.run_diagnosis,
+            "2": self.show_path_progress,
+            "3": self.continue_next_lesson,
+            "4": self.choose_lesson,
+            "5": self.export_notes_cli,
+        }
+        while True:
+            self.clear_screen()
+            self.print_header()
+            print("RUTAS DE APRENDIZAJE GUIADAS")
+            print("Todo ocurre en local: no se ejecutan comandos ni se piden datos personales.\n")
+            print("1. Diagnóstico y ruta recomendada")
+            print("2. Ver rutas y progreso")
+            print("3. Continuar siguiente lección pendiente")
+            print("4. Elegir lección de una ruta")
+            print("5. Exportar apuntes a un archivo")
+            print("6. Volver al menú principal\n")
+            choice = input("Selecciona una opción: ").strip()
+            if choice == "6":
+                return
+            if choice in actions:
+                actions[choice]()
+
+    @staticmethod
+    def _select_path(flow: LearningFlow) -> str | None:
+        paths = flow.list_paths()
+        print("\nRUTAS DISPONIBLES")
         for index, path in enumerate(paths, 1):
-            print(f"{index}. {path['title']} ({len(path['topics'])} temas)")
+            bar = LearningFlow.format_progress_bar(path["completed"], path["total"])
+            print(
+                f"{index}. {path['title']} — {path['completed']}/{path['total']} "
+                f"[{bar}] ({path['percent']}%)"
+            )
         value = input("\nSelecciona una ruta (Enter para volver): ").strip()
         if value.isdecimal() and 1 <= int(value) <= len(paths):
-            chosen = paths[int(value) - 1]
-            print(f"\n{chosen['title']}")
-            for index, topic in enumerate(chosen["topics"], 1):
-                print(f"{index}. {topic['label']} — {topic['category']}")
-            print(
-                "\nEscribe el nombre de cualquiera de estos temas en 'Hacer una pregunta'."
+            return str(paths[int(value) - 1]["id"])
+        return None
+
+    def run_diagnosis(self) -> None:
+        questions = self.flow.get_diagnosis_questions()
+        print("\nDIAGNÓSTICO DE PARTIDA\n" + self.flow.curriculum["diagnosis"]["intro"])
+        answers: dict[str, str] = {}
+        for question in questions:
+            print("\n" + question["prompt"])
+            for index, option in enumerate(question["options"], 1):
+                print(f"  {index}. {option['label']}")
+            value = input("Tu elección (1-4, Enter para omitir): ").strip()
+            if value.isdecimal() and 1 <= int(value) <= len(question["options"]):
+                answers[question["id"]] = question["options"][int(value) - 1]["id"]
+        if not answers:
+            print("\nNo se registraron respuestas; no se propone ninguna ruta.")
+            input("\nPulsa Enter para continuar…")
+            return
+        result = self.flow.diagnose(answers)
+        print(f"\nRUTA RECOMENDADA: {result.title}")
+        print(result.explanation)
+        start = input("\n¿Abrir la primera lección pendiente? (s/N): ").strip().casefold()
+        if start == "s":
+            index = self.flow.next_lesson(result.path_id)
+            self.run_lesson(result.path_id, 0 if index is None else index)
+
+    def show_path_progress(self) -> None:
+        path_id = self._select_path(self.flow)
+        if not path_id:
+            return
+        path = self.flow.get_path(path_id)
+        print(f"\n{path['title']} — {path['completed']}/{path['total']}")
+        for lesson in path["lessons"]:
+            mark = "✓" if lesson["completed"] else "·"
+            print(f"  {mark} {lesson['index'] + 1}. {lesson['topic']}")
+        input("\nPulsa Enter para continuar…")
+
+    def continue_next_lesson(self) -> None:
+        path_id = self._select_path(self.flow)
+        if not path_id:
+            return
+        index = self.flow.next_lesson(path_id)
+        if index is None:
+            print("\nEsta ruta está completa. ¡Buen trabajo!")
+            input("\nPulsa Enter para continuar…")
+            return
+        self.run_lesson(path_id, index)
+
+    def choose_lesson(self) -> None:
+        path_id = self._select_path(self.flow)
+        if not path_id:
+            return
+        path = self.flow.get_path(path_id)
+        print("\nLECCIONES")
+        for lesson in path["lessons"]:
+            mark = "✓" if lesson["completed"] else "·"
+            print(f"  {mark} {lesson['index'] + 1}. {lesson['topic']}")
+        value = input("\nSelecciona una lección (Enter para volver): ").strip()
+        if value.isdecimal() and 1 <= int(value) <= path["total"]:
+            self.run_lesson(path_id, int(value) - 1)
+
+    def run_lesson(self, path_id: str, index: int) -> None:
+        current = index
+        while True:
+            lesson = self.flow.get_lesson(path_id, current)
+            print(f"\nLECCIÓN {current + 1}/{lesson['total']} · {lesson['title']}")
+            print("\n" + lesson["explanation"])
+            if lesson["steps"]:
+                print("\nPASOS (para leer; MentorAI no los ejecuta)")
+                for number, step in enumerate(lesson["steps"], 1):
+                    print(f"  {number}. {step}")
+            if lesson["security_tips"]:
+                print("\nSEGURIDAD")
+                for tip in lesson["security_tips"]:
+                    print(f"  - {tip}")
+            print("\nCOMPROBACIÓN DE COMPRENSIÓN")
+            print(lesson["exercise"]["prompt"])
+            for number, option in enumerate(lesson["exercise"]["options"], 1):
+                print(f"  {number}. {option}")
+            value = input("\nTu respuesta (número o texto, 'salir' para volver): ").strip()
+            if value.casefold() in ("salir", "volver", ""):
+                return
+            result = self.flow.check_exercise(path_id, current, value)
+            if result["correct"]:
+                print("\n✓ Correcto. " + result["explanation"])
+                progress = result["progress"]
+                if progress:
+                    print(
+                        f"  Progreso local: nivel {progress.level}, "
+                        f"{progress.topics_completed} tema(s) entendido(s)."
+                    )
+            else:
+                print("\n✗ Todavía no. " + result["explanation"])
+                print(f"  Respuesta correcta: {result['correct_answer']}")
+            following = self.flow.next_lesson(path_id)
+            if following is None:
+                print("\nHas completado todas las lecciones de esta ruta.")
+                input("\nPulsa Enter para continuar…")
+                return
+            more = input("\n¿Continuar con la siguiente lección? (s/N): ").strip().casefold()
+            if more != "s":
+                return
+            current = following
+
+    def export_notes_cli(self) -> None:
+        path_id = None
+        choice = input("\n¿Exportar solo una ruta? (s/N): ").strip().casefold()
+        if choice == "s":
+            path_id = self._select_path(self.flow)
+            if not path_id:
+                return
+        include_history = (
+            input("¿Incluir consultas locales redactadas? (s/N): ").strip().casefold()
+            == "s"
+        )
+        filename = input("Archivo de destino [apuntes_mentorai.md]: ").strip()
+        destination = Path(filename or "apuntes_mentorai.md")
+        try:
+            written = self.flow.write_notes(
+                destination, path_id=path_id, include_history=include_history
             )
+        except OSError as exc:
+            print(f"\nNo se pudieron escribir los apuntes: {exc}")
+        else:
+            print(f"\nApuntes guardados en: {written.resolve()}")
         input("\nPulsa Enter para continuar…")
 
     def show_progress(self) -> None:
